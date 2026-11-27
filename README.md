@@ -76,12 +76,14 @@ Alicudi/
 │   ├── universe_manager.py                       # Point-in-Time market cap screening, ADTV filter & matrix alignment
 │   ├── fundamental_engine.py                     # PIT fundamental matrices & QualityValueModel ("My Strategy")
 │   ├── backtest_engine.py                        # Walk-forward portfolio simulator with turnover & fees
-│   └── performance.py                            # Risk, return, drawdown & benchmark attribution analytics
+│   ├── performance.py                            # Risk, return, drawdown & benchmark attribution analytics
+│   └── ibkr_trader.py                            # IBKR Paper Trading execution engine (Borsa Italiana / BVME)
 ├── scripts/
 │   ├── 01_download_all_data.py                   # Step 1: Download raw prices, financials & integrate delistings
 │   ├── 02_prepare_dataset.py                     # Step 2: Filter universe & build synchronized PIT matrices
 │   ├── 03_run_strategy.py                        # Step 3: Run walk-forward backtest, portfolio & equity curve
-│   └── 04_plot_rolling_returns.py                # Step 4: Generate 1-Year and 5-Year rolling return charts & CSVs
+│   ├── 04_plot_rolling_returns.py                # Step 4: Generate 1-Year and 5-Year rolling return charts & CSVs
+│   └── 05_execute_ibkr_paper.py                  # Step 5: Deploy & rebalance on IBKR Paper Trading (€100k)
 ├── data/
 │   ├── raw/                                      # Raw market parquet files, Borsa Italiana PDFs & JSON metadata
 │   └── processed/                                # Synchronized matrices (Prices, Returns, Market Cap, PIT Ratios)
@@ -111,4 +113,8 @@ python scripts/03_run_strategy.py
 
 # 3. Generate 1-Year and 5-Year rolling return charts and distributions
 python scripts/04_plot_rolling_returns.py
+
+# 4. Preview or execute Paper Trading orders on Interactive Brokers (TWS port 7497 / Gateway 4002)
+python scripts/05_execute_ibkr_paper.py --dry-run
+python scripts/05_execute_ibkr_paper.py --execute --port 7497
 ```

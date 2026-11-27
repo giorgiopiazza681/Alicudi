@@ -32,3 +32,12 @@ DEFAULT_REBALANCE_FREQ = "Q"              # Quarterly rebalancing
 DEFAULT_LOOKBACK_DAYS = 252               # 1-Year lookback window (252 trading days)
 TRANSACTION_COST_BPS = 20                 # 20 bps (0.20%) per one-way trade
 RISK_FREE_RATE = 0.025                    # 2.5% annualized risk-free rate
+
+# Interactive Brokers (IBKR) Paper Trading Defaults
+IBKR_HOST = "127.0.0.1"
+IBKR_PORT = 7497                          # 7497 = TWS Paper | 4002 = IB Gateway Paper
+IBKR_CLIENT_ID = 10
+PAPER_ACCOUNT_CAPITAL_EUR = 100_000.0     # €100,000 demo account allocation
+PAPER_CASH_BUFFER_PCT = 0.015             # 1.5% cash buffer for fees & share rounding
+MIN_REBALANCE_TRADE_EUR = 250.0           # Skip micro-adjustments below €250
+LIMIT_ORDER_SLIPPAGE_BPS = 35             # 35 bps limit collar for small-cap liquidity protection
