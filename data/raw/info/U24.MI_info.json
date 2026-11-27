@@ -1,8 +1,8 @@
 {
   "symbol": "U24.MI",
-  "marketCap": 3970166.3517165333,
+  "marketCap": 3603357.497,
   "currency": "EUR",
-  "lastPrice": 0.18400000035762787,
+  "lastPrice": 0.167,
   "fiftyTwoWeekLow": 0.1459999978542328,
   "fiftyTwoWeekHigh": 0.4569999873638153,
   "sharesOutstanding": 21576991,
@@ -10,12 +10,14 @@
   "longName": "UCapital24 S.p.A.",
   "sector": "Communication Services",
   "industry": "Internet Content & Information",
-  "forwardPE": 9.2,
-  "priceToBook": 0.91542286,
-  "enterpriseToEbitda": 4.396,
-  "profitMargins": 0.01498,
-  "operatingMargins": 0.22618,
-  "returnOnEquity": 0.01102,
-  "debtToEquity": 15.686,
-  "totalDebt": 674073
+  "trailingPE": 16.7,
+  "forwardPE": 8.35,
+  "priceToBook": 0.6626984,
+  "enterpriseToEbitda": 3.918,
+  "profitMargins": 0.080970004,
+  "operatingMargins": 0.11526,
+  "returnOnEquity": 0.0431,
+  "debtToEquity": 0.455,
+  "totalDebt": 24582,
+  "dividendYield": 0.0
 }

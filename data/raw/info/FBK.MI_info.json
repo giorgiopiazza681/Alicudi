@@ -1,8 +1,8 @@
 {
   "symbol": "FBK.MI",
-  "marketCap": 12995040114.005693,
+  "marketCap": 13215295406.99051,
   "currency": "EUR",
-  "lastPrice": 21.239999771118164,
+  "lastPrice": 21.600000381469727,
   "fiftyTwoWeekLow": 17.55500030517578,
   "fiftyTwoWeekHigh": 25.049999237060547,
   "sharesOutstanding": 611819221,
@@ -10,12 +10,12 @@
   "longName": "FinecoBank Banca Fineco S.p.A.",
   "sector": "Financial Services",
   "industry": "Banks - Regional",
-  "trailingPE": 19.30909,
-  "forwardPE": 16.464989,
-  "priceToBook": 5.4225173,
-  "profitMargins": 0.48521,
-  "operatingMargins": 0.71536005,
-  "returnOnEquity": 0.28855,
-  "totalDebt": 2384907008,
-  "dividendYield": 3.63
+  "trailingPE": 19.636364,
+  "forwardPE": 16.679922,
+  "priceToBook": 5.1306415,
+  "profitMargins": 0.48688,
+  "operatingMargins": 0.72347,
+  "returnOnEquity": 0.27969998,
+  "totalDebt": 2432873984,
+  "dividendYield": 3.8
 }

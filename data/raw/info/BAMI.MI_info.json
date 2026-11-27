@@ -1,8 +1,8 @@
 {
   "symbol": "BAMI.MI",
-  "marketCap": 22430519308.83394,
+  "marketCap": 20721886838.374454,
   "currency": "EUR",
-  "lastPrice": 14.899999618530273,
+  "lastPrice": 13.765000343322754,
   "fiftyTwoWeekLow": 10.9399995803833,
   "fiftyTwoWeekHigh": 17.450000762939453,
   "sharesOutstanding": 1505404019,
@@ -10,12 +10,12 @@
   "longName": "Banco BPM S.p.A.",
   "sector": "Financial Services",
   "industry": "Banks - Regional",
-  "trailingPE": 11.732284,
-  "forwardPE": 10.428405,
-  "priceToBook": 1.4361446,
-  "profitMargins": 0.36146998,
-  "operatingMargins": 0.61568,
-  "returnOnEquity": 0.12613,
-  "totalDebt": 51835170816,
-  "dividendYield": 6.54
+  "trailingPE": 11.012,
+  "forwardPE": 9.94071,
+  "priceToBook": 1.306473,
+  "profitMargins": 0.34537998,
+  "operatingMargins": 0.46686,
+  "returnOnEquity": 0.1236,
+  "totalDebt": 33993385984,
+  "dividendYield": 7.91
 }

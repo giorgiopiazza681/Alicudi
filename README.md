@@ -36,20 +36,20 @@ An institutional-grade quantitative framework for stock selection, portfolio con
 
 ## 📊 Comparative Performance vs FTSE MIB TR (2000 – 2026)
 
-Out-of-sample walk-forward backtest from **January 2000 to February 2026 (6,847 trading days, 27.2 years)**:
+Out-of-sample walk-forward backtest from **January 2000 to November 2026 (6,884 trading days, 27.3 years)**:
 
-| Metric (2000 – 2026, 27.2 Years) | **My Strategy (15 Stocks, $\le$ €1.0B)** | **FTSE MIB TR (Gross Dividends)** | Spread / Advantage |
+| Metric (2000 – 2026, 27.3 Years) | **My Strategy (15 Stocks, $\le$ €1.0B)** | **FTSE MIB TR (Gross Dividends)** | Spread / Advantage |
 | :--- | :---: | :---: | :---: |
-| **Total Cumulative Return** | **+773.32%** *(8.73x)* | **+203.72%** *(3.04x)* | **+569.60%** |
-| **CAGR (Annualized Return)** | **+8.30% / yr** | **+4.18% / yr** | **+4.12% / yr** |
-| **Annualized Volatility** | **14.01%** | **23.08%** | **-9.07%** *(39% lower risk)* |
-| **Sharpe Ratio** | **0.46** | **0.18** | **+0.28** *(2.6x higher)* |
-| **Sortino Ratio** | **0.39** | **0.07** | **+0.32** *(5.6x higher)* |
-| **Maximum Drawdown (MDD)** | **-56.06%** | **-69.29%** | **+13.23%** *(reduced drawdown)* |
-| **Beta vs FTSE MIB TR** | **0.44** | **1.00** | **-0.56** *(defensive profile)* |
-| **Jensen's Alpha (vs TR)** | **+5.09% / yr** | **0.00%** | **+5.09% / yr** |
-| **1-Year Rolling Win Rate vs TR** | **62.9%** | 37.1% | **+4.50% / yr mean spread** |
-| **5-Year Rolling Win Rate vs TR** | **91.1%** | 8.9% | **+5.98% / yr mean spread** |
+| **Total Cumulative Return** | **+670.67%** *(7.71x)* | **+200.86%** *(3.01x)* | **+469.81%** |
+| **CAGR (Annualized Return)** | **+7.76% / yr** | **+4.12% / yr** | **+3.64% / yr** |
+| **Annualized Volatility** | **13.86%** | **23.07%** | **-9.21%** *(40% lower risk)* |
+| **Sharpe Ratio** | **0.43** | **0.18** | **+0.25** *(2.4x higher)* |
+| **Sortino Ratio** | **0.36** | **0.07** | **+0.29** *(5.1x higher)* |
+| **Maximum Drawdown (MDD)** | **-56.70%** | **-69.29%** | **+12.59%** *(reduced drawdown)* |
+| **Beta vs FTSE MIB TR** | **0.45** | **1.00** | **-0.55** *(defensive profile)* |
+| **Jensen's Alpha (vs TR)** | **+4.58% / yr** | **0.00%** | **+4.58% / yr** |
+| **1-Year Rolling Win Rate vs TR** | **63.3%** | 36.7% | **+3.72% / yr mean spread** |
+| **5-Year Rolling Win Rate vs TR** | **85.6%** | 14.4% | **+4.89% / yr mean spread** |
 
 ---
 
@@ -58,7 +58,7 @@ Out-of-sample walk-forward backtest from **January 2000 to February 2026 (6,847 
 ### 1. Cumulative Equity Curve & Drawdown Profile (2000 – 2026)
 ![Cumulative Performance and Drawdowns](reports/strategy_performance.png)
 
-### 2. 5-Year Rolling Returns (1,260 Trading Days, 2005 – 2026)
+### 2. 5-Year Rolling Returns (1,260 Trading Days, 2004 – 2026)
 ![5-Year Rolling Returns Trajectory](reports/rolling_returns_5y_trajectory.png)
 ![5-Year Rolling Returns Distribution](reports/rolling_returns_5y_distribution.png)
 

@@ -1,8 +1,8 @@
 {
   "symbol": "LMG.MI",
-  "marketCap": 15152548.516654968,
+  "marketCap": 15449657.033309937,
   "currency": "EUR",
-  "lastPrice": 1.0199999809265137,
+  "lastPrice": 1.0399999618530273,
   "fiftyTwoWeekLow": 0.9350000023841858,
   "fiftyTwoWeekHigh": 1.4500000476837158,
   "sharesOutstanding": 14855440,
@@ -10,14 +10,14 @@
   "longName": "Lucisano Media Group S.p.A.",
   "sector": "Communication Services",
   "industry": "Entertainment",
-  "trailingPE": 51.0,
-  "forwardPE": 2.5888324,
-  "priceToBook": 0.28756696,
-  "enterpriseToEbitda": -107.128,
-  "profitMargins": 0.008450001,
-  "operatingMargins": 0.111099996,
+  "trailingPE": 52.0,
+  "forwardPE": 2.6262624,
+  "priceToBook": 0.29436737,
+  "enterpriseToEbitda": -4.292,
+  "profitMargins": 0.0070700003,
+  "operatingMargins": 0.06387,
   "returnOnEquity": 0.00411,
   "debtToEquity": 54.483,
   "totalDebt": 28618000,
-  "dividendYield": 2.91
+  "dividendYield": 2.94
 }

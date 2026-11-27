@@ -1,8 +1,8 @@
 {
   "symbol": "VIM.MI",
-  "marketCap": 19251833.323846936,
+  "marketCap": 18040180.58937013,
   "currency": "EUR",
-  "lastPrice": 1.4299999475479126,
+  "lastPrice": 1.340000033378601,
   "fiftyTwoWeekLow": 1.0499999523162842,
   "fiftyTwoWeekHigh": 1.899999976158142,
   "sharesOutstanding": 13462821,
@@ -10,13 +10,13 @@
   "longName": "Vimi Fasteners S.p.A.",
   "sector": "Industrials",
   "industry": "Tools & Accessories",
-  "trailingPE": 14.299999,
-  "priceToBook": 0.5791818,
-  "enterpriseToEbitda": 6.088,
-  "profitMargins": 0.02343,
-  "operatingMargins": 0.06039,
+  "trailingPE": 13.400001,
+  "priceToBook": 0.5482815,
+  "enterpriseToEbitda": 6.946,
+  "profitMargins": 0.023440002,
+  "operatingMargins": 0.04614,
   "returnOnEquity": 0.04112,
   "debtToEquity": 71.409,
   "totalDebt": 23493000,
-  "dividendYield": 6.9
+  "dividendYield": 7.46
 }

@@ -507,7 +507,7 @@ class FundamentalEngine:
         meta_path = self.pit_dir / "fundamental_metadata.parquet"
         if pe_path.exists() and meta_path.exists():
             pe_df = pd.read_parquet(pe_path)
-            if pe_df.shape[1] == prices_matrix.shape[1]:
+            if pe_df.shape[1] == prices_matrix.shape[1] and pe_df.shape[0] == prices_matrix.shape[0]:
                 return {
                     "pe": pe_df,
                     "ev_ebitda": pd.read_parquet(self.pit_dir / "ev_ebitda_matrix.parquet"),

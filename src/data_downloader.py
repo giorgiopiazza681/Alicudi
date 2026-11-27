@@ -98,6 +98,16 @@ class ItalianMarketDownloader:
                 logger.warning(f"Benchmark {ticker} returned no data.")
                 return None
 
+            df.index = pd.to_datetime(df.index).tz_localize(None).normalize()
+            if benchmark_file.exists():
+                try:
+                    old_df = pd.read_parquet(benchmark_file)
+                    old_df.index = pd.to_datetime(old_df.index).tz_localize(None).normalize()
+                    combined = pd.concat([old_df, df])
+                    df = combined[~combined.index.duplicated(keep="last")].sort_index()
+                except Exception:
+                    pass
+
             df.to_parquet(benchmark_file)
             logger.info(
                 f"Benchmark {ticker} downloaded successfully: {len(df)} bars "
@@ -326,6 +336,15 @@ class ItalianMarketDownloader:
 
                         # Ensure valid rows
                         if not sub_df.empty and len(sub_df) >= 5:
+                            sub_df.index = pd.to_datetime(sub_df.index).tz_localize(None).normalize()
+                            if p_file.exists():
+                                try:
+                                    old_df = pd.read_parquet(p_file)
+                                    old_df.index = pd.to_datetime(old_df.index).tz_localize(None).normalize()
+                                    combined = pd.concat([old_df, sub_df])
+                                    sub_df = combined[~combined.index.duplicated(keep="last")].sort_index()
+                                except Exception:
+                                    pass
                             sub_df.to_parquet(p_file)
                             success_count += 1
                             total_bars += len(sub_df)

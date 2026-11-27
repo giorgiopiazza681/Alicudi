@@ -1,8 +1,8 @@
 {
   "symbol": "BC.MI",
-  "marketCap": 5478079833.984375,
+  "marketCap": 6034319854.736328,
   "currency": "EUR",
-  "lastPrice": 80.55999755859375,
+  "lastPrice": 88.73999786376953,
   "fiftyTwoWeekLow": 69.0199966430664,
   "fiftyTwoWeekHigh": 102.4000015258789,
   "sharesOutstanding": 68000000,
@@ -10,14 +10,14 @@
   "longName": "Brunello Cucinelli S.p.A.",
   "sector": "Consumer Cyclical",
   "industry": "Luxury Goods",
-  "trailingPE": 0.0007196397,
-  "forwardPE": 30.691158,
-  "priceToBook": 9.997519,
-  "enterpriseToEbitda": 21.416,
+  "trailingPE": 43.714287,
+  "forwardPE": 33.594803,
+  "priceToBook": 11.012658,
+  "enterpriseToEbitda": 23.312,
   "profitMargins": 0.0936,
-  "operatingMargins": 0.17124,
+  "operatingMargins": 0.16860001,
   "returnOnEquity": 0.26791,
   "debtToEquity": 217.133,
   "totalDebt": 1227437952,
-  "dividendYield": 1.29
+  "dividendYield": 1.17
 }

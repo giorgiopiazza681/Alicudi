@@ -1,8 +1,8 @@
 {
   "symbol": "TGYM.MI",
-  "marketCap": 2540964776.25,
+  "marketCap": 3055136456.9452763,
   "currency": "EUR",
-  "lastPrice": 12.75,
+  "lastPrice": 15.329999923706055,
   "fiftyTwoWeekLow": 11.920000076293945,
   "fiftyTwoWeekHigh": 21.81999969482422,
   "sharesOutstanding": 199291355,
@@ -10,14 +10,14 @@
   "longName": "Technogym S.p.A.",
   "sector": "Consumer Cyclical",
   "industry": "Leisure",
-  "trailingPE": 21.98276,
-  "forwardPE": 18.42672,
-  "priceToBook": 8.388158,
-  "enterpriseToEbitda": 12.776,
+  "trailingPE": 27.375,
+  "forwardPE": 22.41392,
+  "priceToBook": 10.085526,
+  "enterpriseToEbitda": 14.923,
   "profitMargins": 0.11067,
-  "operatingMargins": 0.11862001,
+  "operatingMargins": 0.15962,
   "returnOnEquity": 0.41116002,
   "debtToEquity": 40.779,
   "totalDebt": 124749000,
-  "dividendYield": 2.93
+  "dividendYield": 2.52
 }

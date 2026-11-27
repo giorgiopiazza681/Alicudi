@@ -1,8 +1,8 @@
 {
   "symbol": "GMS.MI",
-  "marketCap": 16740620.000000002,
+  "marketCap": 16865550.0,
   "currency": "EUR",
-  "lastPrice": 1.34,
+  "lastPrice": 1.35,
   "fiftyTwoWeekLow": 1.2000000476837158,
   "fiftyTwoWeekHigh": 1.9900000095367432,
   "sharesOutstanding": 12493000,
@@ -10,14 +10,14 @@
   "longName": "Giocamondo Study S.p.A.",
   "sector": "Consumer Defensive",
   "industry": "Education & Training Services",
-  "trailingPE": 12.181819,
-  "forwardPE": 7.882353,
-  "priceToBook": 3.1235433,
-  "enterpriseToEbitda": 10.491,
+  "trailingPE": 12.272728,
+  "forwardPE": 7.9411764,
+  "priceToBook": 3.1468532,
+  "enterpriseToEbitda": 10.627,
   "profitMargins": 0.0162,
-  "operatingMargins": -0.55311,
+  "operatingMargins": 0.025999999,
   "returnOnEquity": 0.12187,
   "debtToEquity": 6.325,
   "totalDebt": 339539,
-  "dividendYield": 4.48
+  "dividendYield": 4.44
 }

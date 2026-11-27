@@ -1,18 +1,18 @@
 ,My Strategy,FTSE MIB TR (Gross Dividends),FTSE MIB Price (No Div)
-Total Return,773.32%,203.72%,26.15%
-CAGR,8.30%,4.18%,0.86%
-Annualized Volatility,14.01%,23.08%,23.11%
-Sharpe Ratio,0.46,0.18,0.04
-Sortino Ratio,0.39,0.07,-0.07
-Max Drawdown,-56.06%,-69.29%,-75.33%
-Calmar Ratio,0.15,0.06,0.01
-Daily Win Rate,53.75%,53.43%,52.54%
-Trading Days,"6,847","6,837","6,837"
-Years,27.2,27.1,27.1
-Beta vs FTSE MIB,0.44,N/A,N/A
-Alpha vs FTSE MIB,5.09%,N/A,N/A
-Correlation with FTSE MIB,0.73,N/A,N/A
-Tracking Error,15.99%,N/A,N/A
-Information Ratio,0.26,N/A,N/A
-FTSE MIB CAGR,4.10%,N/A,N/A
-Avg Quarterly Turnover,40.29%,N/A,N/A
+Total Return,670.67%,200.86%,24.13%
+CAGR,7.76%,4.12%,0.80%
+Annualized Volatility,13.86%,23.07%,23.09%
+Sharpe Ratio,0.43,0.18,0.04
+Sortino Ratio,0.36,0.07,-0.07
+Max Drawdown,-56.70%,-69.29%,-75.33%
+Calmar Ratio,0.14,0.06,0.01
+Daily Win Rate,53.83%,53.39%,52.53%
+Trading Days,"6,884","6,874","6,874"
+Years,27.3,27.3,27.3
+Beta vs FTSE MIB,0.45,N/A,N/A
+Alpha vs FTSE MIB,4.58%,N/A,N/A
+Correlation with FTSE MIB,0.74,N/A,N/A
+Tracking Error,15.84%,N/A,N/A
+Information Ratio,0.23,N/A,N/A
+FTSE MIB CAGR,4.04%,N/A,N/A
+Avg Quarterly Turnover,40.95%,N/A,N/A

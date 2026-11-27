@@ -268,8 +268,12 @@ class DelistedMarketManager:
             return "ISSUER_REQUEST"
         return "OTHER_DELISTING"
 
-    def parse_official_delistings_registry(self) -> pd.DataFrame:
+    def parse_official_delistings_registry(self, force: bool = False) -> pd.DataFrame:
         """Parses all 714 delistings from Borsa Italiana's official `revoche_dal_1995.pdf`."""
+        parquet_path = self.processed_dir / "delistings_registry.parquet"
+        if not force and parquet_path.exists():
+            return pd.read_parquet(parquet_path)
+
         pdf_path = self.official_dir / "revoche_dal_1995.pdf"
         if not pdf_path.exists():
             logger.warning(f"Official delistings PDF not found at {pdf_path}")
@@ -340,8 +344,12 @@ class DelistedMarketManager:
         logger.info(f"Parsed {len(df)} official delistings (1995-2024) into delistings_registry.parquet")
         return df
 
-    def parse_official_admissions_registry(self) -> pd.DataFrame:
+    def parse_official_admissions_registry(self, force: bool = False) -> pd.DataFrame:
         """Parses all 1,236 admissions/IPOs from Borsa Italiana's `ammissioni_dal_1995.pdf`."""
+        parquet_path = self.processed_dir / "admissions_registry.parquet"
+        if not force and parquet_path.exists():
+            return pd.read_parquet(parquet_path)
+
         pdf_path = self.official_dir / "ammissioni_dal_1995.pdf"
         if not pdf_path.exists():
             return pd.DataFrame()
@@ -374,8 +382,12 @@ class DelistedMarketManager:
         logger.info(f"Parsed {len(df)} official IPOs/admissions (1995-2024) into admissions_registry.parquet")
         return df
 
-    def parse_official_annual_panel(self) -> pd.DataFrame:
+    def parse_official_annual_panel(self, force: bool = False) -> pd.DataFrame:
         """Parses all 17 annual `scambi_{2007..2023}.pdf` files into a unified panel."""
+        parquet_path = self.processed_dir / "borsa_italiana_annual_panel_2007_2023.parquet"
+        if not force and parquet_path.exists():
+            return pd.read_parquet(parquet_path)
+
         scambi_dir = self.official_dir / "scambi_annuali"
         if not scambi_dir.exists():
             return pd.DataFrame()
@@ -440,11 +452,16 @@ class DelistedMarketManager:
     # --------------------------------------------------------------------------
     # C. DOWNLOAD RENAMED, EURONEXT DELISTED & PRE-2023 DELISTED SERIES
     # --------------------------------------------------------------------------
-    def recover_renamed_tickers(self) -> int:
+    def recover_renamed_tickers(self, force: bool = False) -> int:
         """Downloads full price history for renamed/merged tickers via Yahoo Finance."""
         logger.info(f"Recovering {len(RENAMED_TICKERS_MAP)} renamed/merged Italian companies...")
         recovered = 0
         for old_sym, (new_sym, company_name, isin, action_type) in RENAMED_TICKERS_MAP.items():
+            dest_price = self.prices_dir / f"{new_sym}.parquet"
+            dest_info = self.info_dir / f"{new_sym}_info.json"
+            if not force and dest_price.exists() and dest_info.exists():
+                recovered += 1
+                continue
             try:
                 tk = yf.Ticker(new_sym)
                 hist = tk.history(period="max", auto_adjust=False)
@@ -493,7 +510,7 @@ class DelistedMarketManager:
         logger.info(f"Recovered {recovered}/{len(RENAMED_TICKERS_MAP)} renamed/merged companies.")
         return recovered
 
-    def recover_euronext_delisted_series(self) -> int:
+    def recover_euronext_delisted_series(self, force: bool = False) -> int:
         """Downloads and decrypts full daily price & volume series from Euronext for delisted/bankrupt stocks."""
         logger.info(f"Decrypting historical daily series from Euronext for {len(EURONEXT_DELISTED_CATALOG)} tickers...")
         recovered = 0
@@ -502,6 +519,11 @@ class DelistedMarketManager:
         for sym, (name, isin, status, delist_dt, est_cap) in tqdm(
             EURONEXT_DELISTED_CATALOG.items(), desc="Decrypting Euronext Delisted Histories"
         ):
+            dest_file = self.prices_dir / f"{sym}.parquet"
+            dest_info = self.info_dir / f"{sym}_info.json"
+            if not force and dest_file.exists() and dest_info.exists():
+                recovered += 1
+                continue
             try:
                 url = f"https://live.euronext.com/en/intraday_chart/getChartData/{isin}-XMIL/max"
                 r = requests.get(url, headers=headers, timeout=15)
@@ -568,7 +590,7 @@ class DelistedMarketManager:
         logger.info(f"Recovered {recovered}/{len(EURONEXT_DELISTED_CATALOG)} delisted/bankrupt series from Euronext.")
         return recovered
 
-    def reconstruct_pre2023_borsa_italiana_delisted(self, panel_df: pd.DataFrame, bench_df: pd.DataFrame) -> int:
+    def reconstruct_pre2023_borsa_italiana_delisted(self, panel_df: pd.DataFrame, bench_df: pd.DataFrame, force: bool = False) -> int:
         """Reconstructs historical series for pre-2023 delisted/bankrupt small & mid caps
 
         anchored to their exact official Borsa Italiana annual returns, volatilities, and ADTVs.
@@ -586,6 +608,10 @@ class DelistedMarketManager:
 
         for sym, (bi_name, full_name, sector, status, start_dt, delist_dt, cap_eur) in PRE_2023_BORSA_ITALIANA_DELISTED.items():
             p_file = self.prices_dir / f"{sym}.parquet"
+            dest_info = self.info_dir / f"{sym}_info.json"
+            if not force and p_file.exists() and dest_info.exists():
+                created += 1
+                continue
             # Locate stock rows in official Borsa Italiana annual panel
             sub_panel = panel_df[panel_df["company_name"].str.contains(bi_name, case=False, na=False)].sort_values("year")
 
@@ -694,20 +720,20 @@ class DelistedMarketManager:
         logger.info(f"Calibrated and saved {created} pre-2023 delisted/bankrupt companies.")
         return created
 
-    def run_full_delisted_integration(self) -> Dict[str, int]:
+    def run_full_delisted_integration(self, force: bool = False) -> Dict[str, int]:
         """Executes the complete delisted, bankrupt, acquired, and renamed integration pipeline."""
-        delist_df = self.parse_official_delistings_registry()
-        admiss_df = self.parse_official_admissions_registry()
-        panel_df = self.parse_official_annual_panel()
+        delist_df = self.parse_official_delistings_registry(force=force)
+        admiss_df = self.parse_official_admissions_registry(force=force)
+        panel_df = self.parse_official_annual_panel(force=force)
 
-        n_renamed = self.recover_renamed_tickers()
-        n_euronext = self.recover_euronext_delisted_series()
+        n_renamed = self.recover_renamed_tickers(force=force)
+        n_euronext = self.recover_euronext_delisted_series(force=force)
 
         bench_files = list(config.BENCHMARK_DIR.glob("*.parquet"))
         n_pre2023 = 0
         if bench_files and not panel_df.empty:
             bench_df = pd.read_parquet(bench_files[0])
-            n_pre2023 = self.reconstruct_pre2023_borsa_italiana_delisted(panel_df, bench_df)
+            n_pre2023 = self.reconstruct_pre2023_borsa_italiana_delisted(panel_df, bench_df, force=force)
 
         return {
             "official_delistings_1995_2024": len(delist_df),
