@@ -1,8 +1,8 @@
 {
   "symbol": "HER.MI",
-  "marketCap": 5321494387.078012,
+  "marketCap": 5307143013.314562,
   "currency": "EUR",
-  "lastPrice": 3.7079999446868896,
+  "lastPrice": 3.697999954223633,
   "fiftyTwoWeekLow": 3.4119999408721924,
   "fiftyTwoWeekHigh": 4.449999809265137,
   "sharesOutstanding": 1435138745,
@@ -10,14 +10,14 @@
   "longName": "Hera S.p.A.",
   "sector": "Utilities",
   "industry": "Utilities - Diversified",
-  "trailingPE": 11.5875,
-  "forwardPE": 11.314192,
-  "priceToBook": 1.317229,
-  "enterpriseToEbitda": 7.919,
+  "trailingPE": 11.556251,
+  "forwardPE": 11.283678,
+  "priceToBook": 1.3136767,
+  "enterpriseToEbitda": 7.917,
   "profitMargins": 0.03428,
   "operatingMargins": 0.05208,
   "returnOnEquity": 0.12113,
   "debtToEquity": 133.526,
   "totalDebt": 5800900096,
-  "dividendYield": 4.39
+  "dividendYield": 4.28
 }

@@ -1,8 +1,8 @@
 {
   "symbol": "ITM.MI",
-  "marketCap": 1084314086.1354256,
+  "marketCap": 1120037629.3177128,
   "currency": "EUR",
-  "lastPrice": 25.799999237060547,
+  "lastPrice": 26.649999618530273,
   "fiftyTwoWeekLow": 24.350000381469727,
   "fiftyTwoWeekHigh": 30.299999237060547,
   "sharesOutstanding": 42027679,
@@ -10,14 +10,14 @@
   "longName": "Italmobiliare S.p.A.",
   "sector": "Consumer Defensive",
   "industry": "Packaged Foods",
-  "trailingPE": 17.671232,
-  "forwardPE": 11.417142,
-  "priceToBook": 0.7527132,
-  "enterpriseToEbitda": 11.099,
+  "trailingPE": 18.006756,
+  "forwardPE": 11.793288,
+  "priceToBook": 0.77751195,
+  "enterpriseToEbitda": 11.411,
   "profitMargins": 0.07898,
   "operatingMargins": 0.1361,
   "returnOnEquity": 0.04598,
   "debtToEquity": 36.437,
   "totalDebt": 594921024,
-  "dividendYield": 4.31
+  "dividendYield": 4.17
 }

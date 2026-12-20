@@ -1,8 +1,8 @@
 {
   "symbol": "ARN.MI",
-  "marketCap": 860674524.5933533,
+  "marketCap": 838110020.494461,
   "currency": "EUR",
-  "lastPrice": 16.020000457763672,
+  "lastPrice": 15.600000381469727,
   "fiftyTwoWeekLow": 15.020000457763672,
   "fiftyTwoWeekHigh": 29.399999618530273,
   "sharesOutstanding": 53725000,
@@ -10,14 +10,14 @@
   "longName": "Alerion Clean Power S.p.A.",
   "sector": "Utilities",
   "industry": "Utilities - Renewable",
-  "trailingPE": 9.535715,
-  "forwardPE": 15.821129,
-  "priceToBook": 2.1945205,
-  "enterpriseToEbitda": 19.306,
+  "trailingPE": 8.914286,
+  "forwardPE": 15.4063425,
+  "priceToBook": 2.1369863,
+  "enterpriseToEbitda": 19.135,
   "profitMargins": 0.62836,
   "operatingMargins": 0.23561001,
   "returnOnEquity": 0.25282,
   "debtToEquity": 286.209,
   "totalDebt": 1141992960,
-  "dividendYield": 4.01
+  "dividendYield": 3.92
 }

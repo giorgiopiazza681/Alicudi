@@ -1,8 +1,8 @@
 {
   "symbol": "UNI.MI",
-  "marketCap": 18719652830.242428,
+  "marketCap": 20246434257.825066,
   "currency": "EUR",
-  "lastPrice": 25.3799991607666,
+  "lastPrice": 27.450000762939453,
   "fiftyTwoWeekLow": 18.299999237060547,
   "fiftyTwoWeekHigh": 29.440000534057617,
   "sharesOutstanding": 737574998,
@@ -10,13 +10,13 @@
   "longName": "Unipol Assicurazioni S.p.A.",
   "sector": "Financial Services",
   "industry": "Insurance - Property & Casualty",
-  "trailingPE": 10.6192465,
-  "forwardPE": 12.036821,
-  "priceToBook": 1.8123393,
-  "enterpriseToEbitda": 6.211,
+  "trailingPE": 11.831897,
+  "forwardPE": 12.828722,
+  "priceToBook": 1.9601543,
+  "enterpriseToEbitda": 6.758,
   "profitMargins": 0.1458,
   "operatingMargins": 0.20471,
   "debtToEquity": 40.819,
   "totalDebt": 4822000128,
-  "dividendYield": 4.38
+  "dividendYield": 4.07
 }

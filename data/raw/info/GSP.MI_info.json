@@ -1,8 +1,8 @@
 {
   "symbol": "GSP.MI",
-  "marketCap": 297603197.36564827,
+  "marketCap": 300217571.4523845,
   "currency": "EUR",
-  "lastPrice": 6.829999923706055,
+  "lastPrice": 6.889999866485596,
   "fiftyTwoWeekLow": 5.300000190734863,
   "fiftyTwoWeekHigh": 8.0,
   "sharesOutstanding": 43572943,
@@ -10,14 +10,14 @@
   "longName": "Gas Plus S.p.A.",
   "sector": "Energy",
   "industry": "Oil & Gas E&P",
-  "trailingPE": 11.775863,
-  "forwardPE": 10.5886545,
-  "priceToBook": 1.1763692,
-  "enterpriseToEbitda": 3.441,
+  "trailingPE": 11.879311,
+  "forwardPE": 8.93297,
+  "priceToBook": 1.1867033,
+  "enterpriseToEbitda": 3.486,
   "profitMargins": 0.14373,
   "operatingMargins": 0.24667,
   "returnOnEquity": 0.104049996,
   "debtToEquity": 16.102,
   "totalDebt": 40749000,
-  "dividendYield": 3.71
+  "dividendYield": 3.66
 }

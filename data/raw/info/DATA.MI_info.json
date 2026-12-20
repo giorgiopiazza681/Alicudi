@@ -1,8 +1,8 @@
 {
   "symbol": "DATA.MI",
-  "marketCap": 14941107.367470264,
+  "marketCap": 16415117.919483185,
   "currency": "EUR",
-  "lastPrice": 0.8920000195503235,
+  "lastPrice": 0.9800000190734863,
   "fiftyTwoWeekLow": 0.7900000214576721,
   "fiftyTwoWeekHigh": 1.9800000190734863,
   "sharesOutstanding": 16750120,
@@ -10,14 +10,14 @@
   "longName": "Datrix S.p.A.",
   "sector": "Technology",
   "industry": "Software - Infrastructure",
-  "forwardPE": 18.17441,
-  "priceToBook": 1.8858352,
-  "enterpriseToEbitda": 23.625,
+  "forwardPE": 19.967402,
+  "priceToBook": 2.0718818,
+  "enterpriseToEbitda": 25.421,
   "profitMargins": -0.231,
   "operatingMargins": -0.23384,
   "returnOnEquity": -0.24329,
   "debtToEquity": 57.952,
   "totalDebt": 4595440,
   "dividendYield": 0.0,
-  "trailingPE": 18.17441
+  "trailingPE": 19.967402
 }

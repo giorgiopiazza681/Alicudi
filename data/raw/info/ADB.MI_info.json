@@ -1,8 +1,8 @@
 {
   "symbol": "ADB.MI",
-  "marketCap": 323685959.77808475,
+  "marketCap": 328743565.28084755,
   "currency": "EUR",
-  "lastPrice": 8.960000038146973,
+  "lastPrice": 9.100000381469727,
   "fiftyTwoWeekLow": 8.420000076293945,
   "fiftyTwoWeekHigh": 12.25,
   "sharesOutstanding": 36125665,
@@ -10,14 +10,14 @@
   "longName": "Aeroporto Guglielmo Marconi di Bologna S.p.A.",
   "sector": "Industrials",
   "industry": "Airports & Air Services",
-  "trailingPE": 12.8,
-  "forwardPE": 21.35876,
-  "priceToBook": 1.3691931,
-  "enterpriseToEbitda": 7.238,
+  "trailingPE": 13.000001,
+  "forwardPE": 21.187428,
+  "priceToBook": 1.3905869,
+  "enterpriseToEbitda": 7.418,
   "profitMargins": 0.12804,
   "operatingMargins": 0.18757999,
   "returnOnEquity": 0.110489994,
   "debtToEquity": 43.059,
   "totalDebt": 101795000,
-  "dividendYield": 3.96
+  "dividendYield": 3.9
 }

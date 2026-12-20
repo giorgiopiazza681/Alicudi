@@ -1,8 +1,8 @@
 {
   "symbol": "UCG.MI",
-  "marketCap": 114258635818.16577,
+  "marketCap": 118693535476.45187,
   "currency": "EUR",
-  "lastPrice": 76.26000213623047,
+  "lastPrice": 79.22000122070312,
   "fiftyTwoWeekLow": 57.36000061035156,
   "fiftyTwoWeekHigh": 86.41999816894531,
   "sharesOutstanding": 1498277375,
@@ -10,12 +10,12 @@
   "longName": "UniCredit S.p.A.",
   "sector": "Financial Services",
   "industry": "Banks - Regional",
-  "trailingPE": 9.802056,
-  "forwardPE": 8.570176,
-  "priceToBook": 1.537407,
+  "trailingPE": 10.5345745,
+  "forwardPE": 8.849123,
+  "priceToBook": 1.5970808,
   "profitMargins": 0.45068002,
   "operatingMargins": 0.63804,
   "returnOnEquity": 0.16136,
   "totalDebt": 138800005120,
-  "dividendYield": 8.13
+  "dividendYield": 7.67
 }

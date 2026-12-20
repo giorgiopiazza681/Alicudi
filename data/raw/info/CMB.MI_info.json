@@ -1,8 +1,8 @@
 {
   "symbol": "CMB.MI",
-  "marketCap": 1200588098.2575912,
+  "marketCap": 1303159322.5,
   "currency": "EUR",
-  "lastPrice": 71.4000015258789,
+  "lastPrice": 77.5,
   "fiftyTwoWeekLow": 59.400001525878906,
   "fiftyTwoWeekHigh": 103.4000015258789,
   "sharesOutstanding": 16814959,
@@ -10,14 +10,14 @@
   "longName": "Cembre S.p.A.",
   "sector": "Industrials",
   "industry": "Electrical Equipment & Parts",
-  "trailingPE": 22.382444,
-  "forwardPE": 18.654963,
-  "priceToBook": 5.1507716,
-  "enterpriseToEbitda": 14.668,
+  "trailingPE": 23.484848,
+  "forwardPE": 20.248734,
+  "priceToBook": 5.5908237,
+  "enterpriseToEbitda": 16.077,
   "profitMargins": 0.20378,
   "operatingMargins": 0.25815,
   "returnOnEquity": 0.24160999,
   "debtToEquity": 16.485,
   "totalDebt": 39699000,
-  "dividendYield": 3.01
+  "dividendYield": 2.66
 }

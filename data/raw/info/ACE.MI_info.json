@@ -1,8 +1,8 @@
 {
   "symbol": "ACE.MI",
-  "marketCap": 4161688002.8438816,
+  "marketCap": 4280714717.251053,
   "currency": "EUR",
-  "lastPrice": 19.579999923706055,
+  "lastPrice": 20.139999389648438,
   "fiftyTwoWeekLow": 19.030000686645508,
   "fiftyTwoWeekHigh": 26.520000457763672,
   "sharesOutstanding": 212547907,
@@ -10,14 +10,14 @@
   "longName": "ACEA S.p.A.",
   "sector": "Utilities",
   "industry": "Utilities - Diversified",
-  "trailingPE": 13.886525,
-  "forwardPE": 12.485493,
-  "priceToBook": 1.365221,
-  "enterpriseToEbitda": 7.838,
+  "trailingPE": 14.385715,
+  "forwardPE": 12.89191,
+  "priceToBook": 1.4042672,
+  "enterpriseToEbitda": 7.949,
   "profitMargins": 0.19604,
   "operatingMargins": 0.20695,
   "returnOnEquity": 0.100509994,
   "debtToEquity": 179.597,
   "totalDebt": 6204858880,
-  "dividendYield": 4.94
+  "dividendYield": 4.68
 }

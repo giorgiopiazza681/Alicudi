@@ -1,8 +1,8 @@
 {
   "symbol": "IP.MI",
-  "marketCap": 4117591062.3322067,
+  "marketCap": 4243704190.9127235,
   "currency": "EUR",
-  "lastPrice": 39.18000030517578,
+  "lastPrice": 40.380001068115234,
   "fiftyTwoWeekLow": 30.100000381469727,
   "fiftyTwoWeekHigh": 51.29999923706055,
   "sharesOutstanding": 105094207,
@@ -10,14 +10,14 @@
   "longName": "Interpump Group S.p.A.",
   "sector": "Industrials",
   "industry": "Specialty Industrial Machinery",
-  "trailingPE": 18.223255,
-  "forwardPE": 16.356075,
-  "priceToBook": 1.8530957,
-  "enterpriseToEbitda": 9.47,
+  "trailingPE": 19.137442,
+  "forwardPE": 16.818832,
+  "priceToBook": 1.909852,
+  "enterpriseToEbitda": 10.004,
   "profitMargins": 0.10564999,
   "operatingMargins": 0.15693,
   "returnOnEquity": 0.10492,
   "debtToEquity": 30.279,
   "totalDebt": 676065024,
-  "dividendYield": 0.92
+  "dividendYield": 0.86
 }

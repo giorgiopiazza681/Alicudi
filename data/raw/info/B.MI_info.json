@@ -1,8 +1,8 @@
 {
   "symbol": "B.MI",
-  "marketCap": 120758022.945,
+  "marketCap": 115193133.3800379,
   "currency": "EUR",
-  "lastPrice": 1.085,
+  "lastPrice": 1.034999966621399,
   "fiftyTwoWeekLow": 0.7620000243186951,
   "fiftyTwoWeekHigh": 1.340000033378601,
   "sharesOutstanding": 111297717,
@@ -10,13 +10,13 @@
   "longName": "Bastogi S.p.A.",
   "sector": "Industrials",
   "industry": "Specialty Business Services",
-  "trailingPE": 13.562501,
-  "priceToBook": 0.98101276,
-  "enterpriseToEbitda": 8.264,
+  "trailingPE": 12.9375,
+  "priceToBook": 0.9358047,
+  "enterpriseToEbitda": 8.014,
   "profitMargins": 1.18135,
   "operatingMargins": 0.24957001,
   "returnOnEquity": 0.08636,
   "debtToEquity": 40.003,
   "totalDebt": 72984000,
-  "dividendYield": 1.26
+  "dividendYield": 1.3
 }

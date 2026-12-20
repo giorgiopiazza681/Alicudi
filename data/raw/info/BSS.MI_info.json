@@ -1,8 +1,8 @@
 {
   "symbol": "BSS.MI",
-  "marketCap": 111902411.46395206,
+  "marketCap": 114294628.56976032,
   "currency": "EUR",
-  "lastPrice": 4.210000038146973,
+  "lastPrice": 4.300000190734863,
   "fiftyTwoWeekLow": 3.8350000381469727,
   "fiftyTwoWeekHigh": 7.349999904632568,
   "sharesOutstanding": 26580145,
@@ -10,14 +10,14 @@
   "longName": "Biesse S.p.A.",
   "sector": "Industrials",
   "industry": "Specialty Industrial Machinery",
-  "forwardPE": 33.706966,
-  "priceToBook": 0.5035283,
-  "enterpriseToEbitda": 7.107,
+  "forwardPE": 34.427544,
+  "priceToBook": 0.51429254,
+  "enterpriseToEbitda": 7.303,
   "profitMargins": -0.02022,
   "operatingMargins": 0.00953,
   "returnOnEquity": -0.054920003,
   "debtToEquity": 62.145,
   "totalDebt": 138108992,
   "dividendYield": 0.0,
-  "trailingPE": 33.706966
+  "trailingPE": 34.427544
 }

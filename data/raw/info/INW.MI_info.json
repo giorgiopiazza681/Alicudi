@@ -1,8 +1,8 @@
 {
   "symbol": "INW.MI",
-  "marketCap": 6597207316.239065,
+  "marketCap": 7071015045.00729,
   "currency": "EUR",
-  "lastPrice": 7.309999942779541,
+  "lastPrice": 7.835000038146973,
   "fiftyTwoWeekLow": 5.974999904632568,
   "fiftyTwoWeekHigh": 9.09000015258789,
   "sharesOutstanding": 902490748,
@@ -10,14 +10,14 @@
   "longName": "Infrastrutture Wireless Italiane S.p.A.",
   "sector": "Real Estate",
   "industry": "Real Estate Services",
-  "trailingPE": 20.305555,
-  "forwardPE": 20.77649,
-  "priceToBook": 2.117613,
-  "enterpriseToEbitda": 16.054,
+  "trailingPE": 21.175676,
+  "forwardPE": 23.025831,
+  "priceToBook": 2.2696989,
+  "enterpriseToEbitda": 16.637,
   "profitMargins": 0.30542,
   "operatingMargins": 0.52279,
   "returnOnEquity": 0.09556,
   "debtToEquity": 168.085,
   "totalDebt": 5417754112,
-  "dividendYield": 7.64
+  "dividendYield": 7.23
 }

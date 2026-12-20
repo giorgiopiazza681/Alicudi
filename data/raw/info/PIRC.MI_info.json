@@ -1,8 +1,8 @@
 {
   "symbol": "PIRC.MI",
-  "marketCap": 6899849238.7273655,
+  "marketCap": 6775087547.430116,
   "currency": "EUR",
-  "lastPrice": 6.360000133514404,
+  "lastPrice": 6.244999885559082,
   "fiftyTwoWeekLow": 5.309999942779541,
   "fiftyTwoWeekHigh": 7.164999961853027,
   "sharesOutstanding": 1084881933,
@@ -10,14 +10,14 @@
   "longName": "Pirelli & C. S.p.A.",
   "sector": "Consumer Cyclical",
   "industry": "Auto Parts",
-  "trailingPE": 13.250001,
-  "forwardPE": 11.332858,
-  "priceToBook": 1.0584124,
-  "enterpriseToEbitda": 6.798,
+  "trailingPE": 13.010417,
+  "forwardPE": 11.267275,
+  "priceToBook": 1.0392745,
+  "enterpriseToEbitda": 6.739,
   "profitMargins": 0.07219,
   "operatingMargins": 0.13188,
   "returnOnEquity": 0.088599995,
   "debtToEquity": 44.807,
   "totalDebt": 3040896000,
-  "dividendYield": 3.83
+  "dividendYield": 3.84
 }

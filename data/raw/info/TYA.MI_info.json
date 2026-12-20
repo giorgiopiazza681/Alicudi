@@ -1,8 +1,8 @@
 {
   "symbol": "TYA.MI",
-  "marketCap": 319195216.9,
+  "marketCap": 321056413.5,
   "currency": "EUR",
-  "lastPrice": 17.15,
+  "lastPrice": 17.25,
   "fiftyTwoWeekLow": 16.549999237060547,
   "fiftyTwoWeekHigh": 20.600000381469727,
   "sharesOutstanding": 18611966,
@@ -10,13 +10,13 @@
   "longName": "Toscana Aeroporti S.p.A.",
   "sector": "Industrials",
   "industry": "Airports & Air Services",
-  "trailingPE": 18.641304,
-  "priceToBook": 2.3882465,
-  "enterpriseToEbitda": 9.049,
+  "trailingPE": 18.956043,
+  "priceToBook": 2.4021723,
+  "enterpriseToEbitda": 9.39,
   "profitMargins": 0.10271,
   "operatingMargins": 0.20407,
   "returnOnEquity": 0.13849,
-  "debtToEquity": 83.06,
-  "totalDebt": 102930000,
-  "dividendYield": 2.19
+  "debtToEquity": 83.956,
+  "totalDebt": 103505000,
+  "dividendYield": 2.15
 }

@@ -1,8 +1,8 @@
 {
   "symbol": "TES.MI",
-  "marketCap": 251831676.90566748,
+  "marketCap": 282219970.51693106,
   "currency": "EUR",
-  "lastPrice": 0.41850000619888306,
+  "lastPrice": 0.4690000116825104,
   "fiftyTwoWeekLow": 0.11420000344514847,
   "fiftyTwoWeekHigh": 0.5910000205039978,
   "sharesOutstanding": 601748323,
@@ -10,14 +10,14 @@
   "longName": "Tesmec S.p.A.",
   "sector": "Industrials",
   "industry": "Specialty Industrial Machinery",
-  "forwardPE": 11.957143,
-  "priceToBook": 3.2695312,
-  "enterpriseToEbitda": 14.927,
+  "forwardPE": 13.400001,
+  "priceToBook": 3.6640625,
+  "enterpriseToEbitda": 16.222,
   "profitMargins": 0.0219,
   "operatingMargins": 0.070310004,
   "returnOnEquity": 0.041750003,
   "debtToEquity": 232.703,
   "totalDebt": 189895008,
   "dividendYield": 0.0,
-  "trailingPE": 11.957143
+  "trailingPE": 13.400001
 }

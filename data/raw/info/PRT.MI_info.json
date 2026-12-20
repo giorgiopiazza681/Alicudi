@@ -1,8 +1,8 @@
 {
   "symbol": "PRT.MI",
-  "marketCap": 299621559.29087734,
+  "marketCap": 288249782.88783646,
   "currency": "EUR",
-  "lastPrice": 6.059999942779541,
+  "lastPrice": 5.829999923706055,
   "fiftyTwoWeekLow": 4.40500020980835,
   "fiftyTwoWeekHigh": 8.579999923706055,
   "sharesOutstanding": 49442502,
@@ -10,14 +10,14 @@
   "longName": "Esprinet S.p.A.",
   "sector": "Technology",
   "industry": "Electronics & Computer Distribution",
-  "trailingPE": 13.173913,
-  "forwardPE": 9.885808,
-  "priceToBook": 0.80951107,
-  "enterpriseToEbitda": 11.333,
+  "trailingPE": 12.673913,
+  "forwardPE": 9.510604,
+  "priceToBook": 0.7787871,
+  "enterpriseToEbitda": 11.353,
   "profitMargins": 0.00486,
   "operatingMargins": 0.012,
   "returnOnEquity": 0.059,
   "debtToEquity": 165.199,
   "totalDebt": 628620992,
-  "dividendYield": 6.03
+  "dividendYield": 6.02
 }

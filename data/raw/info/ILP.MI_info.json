@@ -1,8 +1,8 @@
 {
   "symbol": "ILP.MI",
-  "marketCap": 90289500.0,
+  "marketCap": 92697217.70381927,
   "currency": "EUR",
-  "lastPrice": 7.5,
+  "lastPrice": 7.699999809265137,
   "fiftyTwoWeekLow": 5.199999809265137,
   "fiftyTwoWeekHigh": 9.0,
   "sharesOutstanding": 12038600,
@@ -10,14 +10,14 @@
   "longName": "ILPRA S.p.A.",
   "sector": "Industrials",
   "industry": "Specialty Industrial Machinery",
-  "trailingPE": 12.931035,
-  "forwardPE": 8.152174,
-  "priceToBook": 2.3430178,
-  "enterpriseToEbitda": 8.109,
+  "trailingPE": 12.833332,
+  "forwardPE": 8.369565,
+  "priceToBook": 2.4054983,
+  "enterpriseToEbitda": 8.274,
   "profitMargins": 0.07742,
   "operatingMargins": 0.13087,
   "returnOnEquity": 0.19635001,
   "debtToEquity": 87.286,
   "totalDebt": 40650068,
-  "dividendYield": 1.6
+  "dividendYield": 1.56
 }

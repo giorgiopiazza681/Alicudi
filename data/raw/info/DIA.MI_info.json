@@ -1,8 +1,8 @@
 {
   "symbol": "DIA.MI",
-  "marketCap": 3820024195.883644,
+  "marketCap": 3896877798.52726,
   "currency": "EUR",
-  "lastPrice": 77.54000091552734,
+  "lastPrice": 79.0999984741211,
   "fiftyTwoWeekLow": 52.34000015258789,
   "fiftyTwoWeekHigh": 85.81999969482422,
   "sharesOutstanding": 49265207,
@@ -10,14 +10,14 @@
   "longName": "DiaSorin S.p.A.",
   "sector": "Healthcare",
   "industry": "Diagnostics & Research",
-  "trailingPE": 28.507353,
-  "forwardPE": 17.815622,
-  "priceToBook": 2.616854,
-  "enterpriseToEbitda": 12.448,
+  "trailingPE": 28.763636,
+  "forwardPE": 18.201483,
+  "priceToBook": 2.6695015,
+  "enterpriseToEbitda": 12.81,
   "profitMargins": 0.119940005,
   "operatingMargins": 0.22338,
   "returnOnEquity": 0.09151,
   "debtToEquity": 53.297,
   "totalDebt": 781699968,
-  "dividendYield": 1.7
+  "dividendYield": 1.66
 }

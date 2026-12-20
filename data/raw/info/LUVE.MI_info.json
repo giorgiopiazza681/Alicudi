@@ -1,8 +1,8 @@
 {
   "symbol": "LUVE.MI",
-  "marketCap": 1352366200.7841873,
+  "marketCap": 1558885070.4316254,
   "currency": "EUR",
-  "lastPrice": 60.900001525878906,
+  "lastPrice": 70.19999694824219,
   "fiftyTwoWeekLow": 34.54999923706055,
   "fiftyTwoWeekHigh": 72.5,
   "sharesOutstanding": 22206341,
@@ -10,14 +10,14 @@
   "longName": "LU-VE S.p.A.",
   "sector": "Industrials",
   "industry": "Building Products & Equipment",
-  "trailingPE": 26.025642,
-  "forwardPE": 19.826672,
-  "priceToBook": 4.8896027,
-  "enterpriseToEbitda": 14.889,
+  "trailingPE": 28.536583,
+  "forwardPE": 22.546103,
+  "priceToBook": 5.6362906,
+  "enterpriseToEbitda": 17.556,
   "profitMargins": 0.08031999,
   "operatingMargins": 0.10804,
   "returnOnEquity": 0.18997,
   "debtToEquity": 138.484,
   "totalDebt": 430255008,
-  "dividendYield": 0.82
+  "dividendYield": 0.69
 }

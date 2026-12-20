@@ -1,8 +1,8 @@
 {
   "symbol": "SRG.MI",
-  "marketCap": 20608377305.970474,
+  "marketCap": 19910244322.33543,
   "currency": "EUR",
-  "lastPrice": 6.139999866485596,
+  "lastPrice": 5.932000160217285,
   "fiftyTwoWeekLow": 5.4019999504089355,
   "fiftyTwoWeekHigh": 6.869999885559082,
   "sharesOutstanding": 3356413315,
@@ -10,14 +10,14 @@
   "longName": "Snam S.p.A.",
   "sector": "Utilities",
   "industry": "Utilities - Regulated Gas",
-  "trailingPE": 18.058823,
-  "forwardPE": 14.479083,
-  "priceToBook": 2.1393728,
-  "enterpriseToEbitda": 12.555,
+  "trailingPE": 17.44706,
+  "forwardPE": 14.08424,
+  "priceToBook": 2.066899,
+  "enterpriseToEbitda": 12.338,
   "profitMargins": 0.29062998,
   "operatingMargins": 0.47711,
   "returnOnEquity": 0.1247,
   "debtToEquity": 215.557,
   "totalDebt": 20853000192,
-  "dividendYield": 4.93
+  "dividendYield": 5.09
 }

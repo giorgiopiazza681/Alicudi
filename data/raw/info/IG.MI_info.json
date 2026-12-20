@@ -1,8 +1,8 @@
 {
   "symbol": "IG.MI",
-  "marketCap": 9261277725.559122,
+  "marketCap": 9267387276.220736,
   "currency": "EUR",
-  "lastPrice": 9.095999717712402,
+  "lastPrice": 9.10200023651123,
   "fiftyTwoWeekLow": 8.04800033569336,
   "fiftyTwoWeekHigh": 11.300000190734863,
   "sharesOutstanding": 1018170406,
@@ -10,14 +10,14 @@
   "longName": "Italgas S.p.A.",
   "sector": "Utilities",
   "industry": "Utilities - Regulated Gas",
-  "trailingPE": 13.37647,
-  "forwardPE": 11.551796,
-  "priceToBook": 2.3335042,
-  "enterpriseToEbitda": 10.062,
+  "trailingPE": 13.002858,
+  "forwardPE": 11.797644,
+  "priceToBook": 2.3350437,
+  "enterpriseToEbitda": 10.093,
   "profitMargins": 0.19541,
   "operatingMargins": 0.35126,
   "returnOnEquity": 0.18125999,
   "debtToEquity": 271.667,
   "totalDebt": 11726499840,
-  "dividendYield": 4.81
+  "dividendYield": 4.83
 }

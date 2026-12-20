@@ -1,8 +1,8 @@
 {
   "symbol": "G.MI",
-  "marketCap": 65955286463.710594,
+  "marketCap": 66945515760.9957,
   "currency": "EUR",
-  "lastPrice": 43.959999084472656,
+  "lastPrice": 44.619998931884766,
   "fiftyTwoWeekLow": 32.060001373291016,
   "fiftyTwoWeekHigh": 46.2400016784668,
   "sharesOutstanding": 1500347767,
@@ -10,14 +10,14 @@
   "longName": "Assicurazioni Generali S.p.A.",
   "sector": "Financial Services",
   "industry": "Insurance - Diversified",
-  "trailingPE": 14.901694,
-  "forwardPE": 12.761671,
-  "priceToBook": 2.070557,
-  "enterpriseToEbitda": 12.683,
+  "trailingPE": 15.125423,
+  "forwardPE": 13.015728,
+  "priceToBook": 2.1016438,
+  "enterpriseToEbitda": 12.882,
   "profitMargins": 0.07684,
   "operatingMargins": 0.12856,
   "returnOnEquity": 0.1514,
   "debtToEquity": 118.93,
   "totalDebt": 41485000704,
-  "dividendYield": 3.76
+  "dividendYield": 3.73
 }

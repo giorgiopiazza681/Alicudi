@@ -1,8 +1,8 @@
 {
   "symbol": "CRL.MI",
-  "marketCap": 3014808294.1747665,
+  "marketCap": 3414158040.4126167,
   "currency": "EUR",
-  "lastPrice": 26.799999237060547,
+  "lastPrice": 30.350000381469727,
   "fiftyTwoWeekLow": 19.600000381469727,
   "fiftyTwoWeekHigh": 32.900001525878906,
   "sharesOutstanding": 112492850,
@@ -10,14 +10,14 @@
   "longName": "Carel Industries S.p.A.",
   "sector": "Technology",
   "industry": "Electronic Components",
-  "trailingPE": 32.682926,
-  "forwardPE": 26.339842,
-  "priceToBook": 5.530334,
-  "enterpriseToEbitda": 18.486,
+  "trailingPE": 39.415585,
+  "forwardPE": 29.621025,
+  "priceToBook": 6.262897,
+  "enterpriseToEbitda": 21.479,
   "profitMargins": 0.13968,
   "operatingMargins": 0.16677,
   "returnOnEquity": 0.21111,
   "debtToEquity": 28.744,
   "totalDebt": 154852992,
-  "dividendYield": 0.75
+  "dividendYield": 0.64
 }

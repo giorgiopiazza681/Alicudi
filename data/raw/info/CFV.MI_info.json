@@ -1,8 +1,8 @@
 {
   "symbol": "CFV.MI",
-  "marketCap": 16269278.948877811,
+  "marketCap": 17163194.4963727,
   "currency": "EUR",
-  "lastPrice": 1.8200000524520874,
+  "lastPrice": 1.9199999570846558,
   "fiftyTwoWeekLow": 1.7100000381469727,
   "fiftyTwoWeekHigh": 2.4600000381469727,
   "sharesOutstanding": 8939164,
@@ -10,13 +10,13 @@
   "longName": "Confinvest Oro S.p.A.",
   "sector": "Financial Services",
   "industry": "Capital Markets",
-  "trailingPE": 10.705882,
-  "priceToBook": 1.376702,
+  "trailingPE": 11.294117,
+  "priceToBook": 1.4523449,
   "profitMargins": 0.0111,
   "operatingMargins": 0.01555,
   "returnOnEquity": 0.13898,
   "debtToEquity": 45.342,
   "totalDebt": 5361940,
-  "dividendYield": 1.94,
-  "enterpriseToEbitda": 6.20941156
+  "dividendYield": 1.77,
+  "enterpriseToEbitda": 6.550587859999999
 }

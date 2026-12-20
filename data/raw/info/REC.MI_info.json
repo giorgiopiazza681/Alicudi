@@ -3,7 +3,7 @@
   "marketCap": 10978798736.5,
   "currency": "EUR",
   "lastPrice": 52.75,
-  "fiftyTwoWeekLow": 43.7599983215332,
+  "fiftyTwoWeekLow": 51.25,
   "fiftyTwoWeekHigh": 53.79999923706055,
   "sharesOutstanding": 208128886,
   "shortName": "RECORDATI ORD",
@@ -19,5 +19,5 @@
   "returnOnEquity": 0.24576999,
   "debtToEquity": 94.369,
   "totalDebt": 2208112896,
-  "dividendYield": 2.69
+  "dividendYield": 0.0269
 }

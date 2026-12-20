@@ -1,8 +1,8 @@
 {
   "symbol": "LDO.MI",
-  "marketCap": 30002113912.230835,
+  "marketCap": 32842840430.76938,
   "currency": "EUR",
-  "lastPrice": 52.01499938964844,
+  "lastPrice": 56.939998626708984,
   "fiftyTwoWeekLow": 44.25,
   "fiftyTwoWeekHigh": 66.26000213623047,
   "sharesOutstanding": 576797352,
@@ -10,14 +10,14 @@
   "longName": "Leonardo S.p.a.",
   "sector": "Industrials",
   "industry": "Aerospace & Defense",
-  "trailingPE": 23.86009,
-  "forwardPE": 17.936268,
-  "priceToBook": 3.0165863,
-  "enterpriseToEbitda": 12.386,
+  "trailingPE": 26.119265,
+  "forwardPE": 19.53425,
+  "priceToBook": 3.3022096,
+  "enterpriseToEbitda": 13.71,
   "profitMargins": 0.058720004,
   "operatingMargins": 0.101560004,
   "returnOnEquity": 0.13012,
   "debtToEquity": 39.85,
   "totalDebt": 4451999744,
-  "dividendYield": 1.24
+  "dividendYield": 1.13
 }

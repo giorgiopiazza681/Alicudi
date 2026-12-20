@@ -1,8 +1,8 @@
 {
   "symbol": "BRE.MI",
-  "marketCap": 3028434953.620529,
+  "marketCap": 3052293360.4453087,
   "currency": "EUR",
-  "lastPrice": 9.520000457763672,
+  "lastPrice": 9.595000267028809,
   "fiftyTwoWeekLow": 7.255000114440918,
   "fiftyTwoWeekHigh": 12.050000190734863,
   "sharesOutstanding": 318112900,
@@ -10,14 +10,14 @@
   "longName": "Brembo N.V.",
   "sector": "Consumer Cyclical",
   "industry": "Auto Parts",
-  "trailingPE": 14.000001,
-  "forwardPE": 11.3473835,
-  "priceToBook": 1.2480336,
-  "enterpriseToEbitda": 6.664,
+  "trailingPE": 13.514085,
+  "forwardPE": 11.271131,
+  "priceToBook": 1.2578658,
+  "enterpriseToEbitda": 6.792,
   "profitMargins": 0.05834,
   "operatingMargins": 0.086260006,
   "returnOnEquity": 0.09556,
   "debtToEquity": 56.61,
   "totalDebt": 1381619968,
-  "dividendYield": 3.31
+  "dividendYield": 3.16
 }

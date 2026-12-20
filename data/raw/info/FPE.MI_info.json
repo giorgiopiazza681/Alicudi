@@ -1,8 +1,8 @@
 {
   "symbol": "FPE.MI",
-  "marketCap": 348666112.0,
+  "marketCap": 378629606.0,
   "currency": "EUR",
-  "lastPrice": 64.0,
+  "lastPrice": 69.5,
   "fiftyTwoWeekLow": 36.20000076293945,
   "fiftyTwoWeekHigh": 75.0,
   "sharesOutstanding": 5447908,
@@ -10,14 +10,14 @@
   "longName": "Fope S.p.A.",
   "sector": "Consumer Cyclical",
   "industry": "Luxury Goods",
-  "trailingPE": 41.830067,
-  "forwardPE": 19.60592,
-  "priceToBook": 6.0491495,
-  "enterpriseToEbitda": 13.685,
+  "trailingPE": 41.616768,
+  "forwardPE": 21.290806,
+  "priceToBook": 6.5689983,
+  "enterpriseToEbitda": 14.894,
   "profitMargins": 0.13876,
   "operatingMargins": 0.20018,
   "returnOnEquity": 0.32015,
   "debtToEquity": 31.252,
   "totalDebt": 15120585,
-  "dividendYield": 1.72
+  "dividendYield": 1.57
 }

@@ -1,8 +1,8 @@
 {
   "symbol": "CALT.MI",
-  "marketCap": 1136335204.5822144,
+  "marketCap": 1129127954.1778564,
   "currency": "EUR",
-  "lastPrice": 9.460000038146973,
+  "lastPrice": 9.399999618530273,
   "fiftyTwoWeekLow": 8.100000381469727,
   "fiftyTwoWeekHigh": 10.979999542236328,
   "sharesOutstanding": 120120000,
@@ -10,13 +10,13 @@
   "longName": "Caltagirone SpA",
   "sector": "Basic Materials",
   "industry": "Building Materials",
-  "trailingPE": 6.8057556,
-  "priceToBook": 0.45592558,
-  "enterpriseToEbitda": 6.491,
+  "trailingPE": 6.6666665,
+  "priceToBook": 0.45303386,
+  "enterpriseToEbitda": 6.543,
   "profitMargins": 0.068179995,
   "operatingMargins": 0.113170005,
   "returnOnEquity": 0.078379996,
   "debtToEquity": 6.665,
   "totalDebt": 278895008,
-  "dividendYield": 3.25
+  "dividendYield": 3.23
 }

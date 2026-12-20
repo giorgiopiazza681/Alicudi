@@ -1,8 +1,8 @@
 {
   "symbol": "RWAY.MI",
-  "marketCap": 1166710027.9827118,
+  "marketCap": 1198932268.0125732,
   "currency": "EUR",
-  "lastPrice": 4.34499979019165,
+  "lastPrice": 4.465000152587891,
   "fiftyTwoWeekLow": 4.039999961853027,
   "fiftyTwoWeekHigh": 6.25,
   "sharesOutstanding": 268517856,
@@ -10,14 +10,14 @@
   "longName": "Rai Way S.p.A.",
   "sector": "Communication Services",
   "industry": "Telecom Services",
-  "trailingPE": 13.578125,
-  "forwardPE": 12.457709,
-  "priceToBook": 6.8749995,
-  "enterpriseToEbitda": 8.383,
+  "trailingPE": 13.530303,
+  "forwardPE": 12.831198,
+  "priceToBook": 7.064873,
+  "enterpriseToEbitda": 8.613,
   "profitMargins": 0.29329002,
   "operatingMargins": 0.43101,
   "returnOnEquity": 0.49091,
   "debtToEquity": 96.233,
   "totalDebt": 163375344,
-  "dividendYield": 7.73
+  "dividendYield": 7.67
 }

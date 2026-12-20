@@ -1,8 +1,8 @@
 {
   "symbol": "DLG.MI",
-  "marketCap": 6881980926.919708,
+  "marketCap": 7115719450.267639,
   "currency": "EUR",
-  "lastPrice": 46.52000045776367,
+  "lastPrice": 48.099998474121094,
   "fiftyTwoWeekLow": 28.479999542236328,
   "fiftyTwoWeekHigh": 49.47999954223633,
   "sharesOutstanding": 147935960,
@@ -10,14 +10,14 @@
   "longName": "De'Longhi S.p.A.",
   "sector": "Consumer Cyclical",
   "industry": "Furnishings, Fixtures & Appliances",
-  "trailingPE": 19.628693,
-  "forwardPE": 16.172094,
-  "priceToBook": 3.2691498,
-  "enterpriseToEbitda": 10.89,
+  "trailingPE": 19.794237,
+  "forwardPE": 16.721361,
+  "priceToBook": 3.3801827,
+  "enterpriseToEbitda": 11.324,
   "profitMargins": 0.08989,
   "operatingMargins": 0.13377,
   "returnOnEquity": 0.18150999,
   "debtToEquity": 21.659,
   "totalDebt": 510100000,
-  "dividendYield": 1.87
+  "dividendYield": 1.81
 }

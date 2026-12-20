@@ -1,10 +1,10 @@
 {
   "symbol": "PLC.MI",
-  "marketCap": 79698968.32,
+  "marketCap": 79698966.58694458,
   "currency": "EUR",
-  "lastPrice": 3.07,
-  "fiftyTwoWeekLow": 1.899999976158142,
-  "fiftyTwoWeekHigh": 3.799999952316284,
+  "lastPrice": 3.069999933242798,
+  "fiftyTwoWeekLow": 3.069999933242798,
+  "fiftyTwoWeekHigh": 3.0799999237060547,
   "sharesOutstanding": 25960576,
   "shortName": "PLC",
   "longName": "PLC SpA",
@@ -19,5 +19,5 @@
   "returnOnEquity": 0.46807998,
   "debtToEquity": 8.489,
   "totalDebt": 2879000,
-  "dividendYield": 3.58
+  "dividendYield": 0.0358
 }

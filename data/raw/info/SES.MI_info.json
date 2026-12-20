@@ -1,8 +1,8 @@
 {
   "symbol": "SES.MI",
-  "marketCap": 1403967278.2774734,
+  "marketCap": 1312486440.945053,
   "currency": "EUR",
-  "lastPrice": 92.8499984741211,
+  "lastPrice": 86.80000305175781,
   "fiftyTwoWeekLow": 70.0999984741211,
   "fiftyTwoWeekHigh": 107.4000015258789,
   "sharesOutstanding": 15120811,
@@ -10,14 +10,14 @@
   "longName": "SeSa S.p.A.",
   "sector": "Technology",
   "industry": "Information Technology Services",
-  "trailingPE": 17.35514,
-  "forwardPE": 10.882635,
-  "priceToBook": 3.0543768,
-  "enterpriseToEbitda": 7.418,
+  "trailingPE": 16.628353,
+  "forwardPE": 10.223781,
+  "priceToBook": 2.8553572,
+  "enterpriseToEbitda": 7.164,
   "profitMargins": 0.02007,
   "operatingMargins": 0.0379,
   "returnOnEquity": 0.15441,
   "debtToEquity": 102.986,
   "totalDebt": 563385984,
-  "dividendYield": 1.51
+  "dividendYield": 1.49
 }

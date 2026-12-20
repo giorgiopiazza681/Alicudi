@@ -1,8 +1,8 @@
 {
   "symbol": "FNM.MI",
-  "marketCap": 187660452.80386853,
+  "marketCap": 182224175.88831115,
   "currency": "EUR",
-  "lastPrice": 0.43149998784065247,
+  "lastPrice": 0.4189999997615814,
   "fiftyTwoWeekLow": 0.39399999380111694,
   "fiftyTwoWeekHigh": 0.546999990940094,
   "sharesOutstanding": 434902568,
@@ -10,14 +10,14 @@
   "longName": "FNM S.p.A.",
   "sector": "Industrials",
   "industry": "Railroads",
-  "trailingPE": 2.397222,
-  "forwardPE": 3.0694265,
-  "priceToBook": 0.36567798,
-  "enterpriseToEbitda": 4.13,
+  "trailingPE": 2.3277776,
+  "forwardPE": 2.9805093,
+  "priceToBook": 0.35508475,
+  "enterpriseToEbitda": 4.116,
   "profitMargins": 0.0889,
   "operatingMargins": 0.092580006,
   "returnOnEquity": 0.15343,
   "debtToEquity": 195.226,
   "totalDebt": 1070860992,
-  "dividendYield": 5.4
+  "dividendYield": 5.62
 }

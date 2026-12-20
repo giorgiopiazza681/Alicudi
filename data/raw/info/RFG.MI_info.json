@@ -1,8 +1,8 @@
 {
   "symbol": "RFG.MI",
-  "marketCap": 133540225.9886303,
+  "marketCap": 143432084.87500954,
   "currency": "EUR",
-  "lastPrice": 4.860000133514404,
+  "lastPrice": 5.21999979019165,
   "fiftyTwoWeekLow": 4.340000152587891,
   "fiftyTwoWeekHigh": 5.599999904632568,
   "sharesOutstanding": 27477412,
@@ -10,14 +10,14 @@
   "longName": "Racing Force S.P.A.",
   "sector": "Consumer Cyclical",
   "industry": "Leisure",
-  "trailingPE": 18.692308,
-  "forwardPE": 18.120806,
-  "priceToBook": 2.026689,
-  "enterpriseToEbitda": 13.781,
+  "trailingPE": 20.076923,
+  "forwardPE": 19.463085,
+  "priceToBook": 2.1768138,
+  "enterpriseToEbitda": 14.341,
   "profitMargins": 0.08853,
   "operatingMargins": 0.10829,
   "returnOnEquity": 0.11288,
   "debtToEquity": 38.607,
   "totalDebt": 25533812,
-  "dividendYield": 1.89
+  "dividendYield": 1.83
 }

@@ -1,8 +1,8 @@
 {
   "symbol": "ERG.MI",
-  "marketCap": 3238504152.607193,
+  "marketCap": 3456536292.607193,
   "currency": "EUR",
-  "lastPrice": 22.280000686645508,
+  "lastPrice": 23.780000686645508,
   "fiftyTwoWeekLow": 20.399999618530273,
   "fiftyTwoWeekHigh": 26.18000030517578,
   "sharesOutstanding": 145354760,
@@ -10,14 +10,14 @@
   "longName": "ERG S.p.A.",
   "sector": "Utilities",
   "industry": "Utilities - Renewable",
-  "trailingPE": 30.944445,
-  "forwardPE": 18.80264,
-  "priceToBook": 1.7774233,
+  "trailingPE": 32.135136,
+  "forwardPE": 20.068527,
+  "priceToBook": 1.8970883,
   "profitMargins": 0.09486,
   "operatingMargins": 0.30611,
   "returnOnEquity": 0.05311,
   "debtToEquity": 113.905,
   "totalDebt": 2138000000,
-  "dividendYield": 4.56,
-  "enterpriseToEbitda": 17.9477781
+  "dividendYield": 4.24,
+  "enterpriseToEbitda": 18.63837888
 }

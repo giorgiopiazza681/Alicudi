@@ -1,8 +1,8 @@
 {
   "symbol": "AZM.MI",
-  "marketCap": 5017699144.390541,
+  "marketCap": 4866760150.284325,
   "currency": "EUR",
-  "lastPrice": 36.900001525878906,
+  "lastPrice": 35.790000915527344,
   "fiftyTwoWeekLow": 30.739999771118164,
   "fiftyTwoWeekHigh": 40.38999938964844,
   "sharesOutstanding": 135981001,
@@ -10,14 +10,14 @@
   "longName": "Azimut Holding S.p.A.",
   "sector": "Financial Services",
   "industry": "Asset Management",
-  "trailingPE": 10.4532585,
-  "forwardPE": 10.0492115,
-  "priceToBook": 2.5882025,
-  "enterpriseToEbitda": 7.072,
+  "trailingPE": 9.725544,
+  "forwardPE": 9.294801,
+  "priceToBook": 2.510346,
+  "enterpriseToEbitda": 6.979,
   "profitMargins": 0.32498002,
   "operatingMargins": 0.43034,
   "returnOnEquity": 0.27388,
   "debtToEquity": 12.492,
   "totalDebt": 251920992,
-  "dividendYield": 5.66
+  "dividendYield": 5.68
 }

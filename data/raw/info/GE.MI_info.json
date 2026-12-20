@@ -1,8 +1,8 @@
 {
   "symbol": "GE.MI",
-  "marketCap": 154087311.16747856,
+  "marketCap": 159057861.29126072,
   "currency": "EUR",
-  "lastPrice": 10.850000381469727,
+  "lastPrice": 11.199999809265137,
   "fiftyTwoWeekLow": 9.699999809265137,
   "fiftyTwoWeekHigh": 12.800000190734863,
   "sharesOutstanding": 14201595,
@@ -10,14 +10,14 @@
   "longName": "Gefran S.p.A.",
   "sector": "Technology",
   "industry": "Electronic Components",
-  "trailingPE": 15.500001,
-  "forwardPE": 15.196079,
-  "priceToBook": 1.4634476,
-  "enterpriseToEbitda": 6.361,
+  "trailingPE": 16.0,
+  "forwardPE": 14.640523,
+  "priceToBook": 1.5106555,
+  "enterpriseToEbitda": 6.763,
   "profitMargins": 0.07068,
   "operatingMargins": 0.096540004,
   "returnOnEquity": 0.09784,
   "debtToEquity": 39.458,
   "totalDebt": 41547000,
-  "dividendYield": 4.04
+  "dividendYield": 3.86
 }

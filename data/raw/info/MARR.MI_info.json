@@ -1,8 +1,8 @@
 {
   "symbol": "MARR.MI",
-  "marketCap": 333576507.5556879,
+  "marketCap": 324896056.8886242,
   "currency": "EUR",
-  "lastPrice": 5.380000114440918,
+  "lastPrice": 5.239999771118164,
   "fiftyTwoWeekLow": 4.730000019073486,
   "fiftyTwoWeekHigh": 9.6899995803833,
   "sharesOutstanding": 62003067,
@@ -10,14 +10,14 @@
   "longName": "MARR S.p.A.",
   "sector": "Consumer Defensive",
   "industry": "Food Distribution",
-  "trailingPE": 18.551725,
-  "forwardPE": 11.38769,
-  "priceToBook": 1.0838034,
-  "enterpriseToEbitda": 10.022,
+  "trailingPE": 17.466665,
+  "forwardPE": 11.091355,
+  "priceToBook": 1.0556003,
+  "enterpriseToEbitda": 9.982,
   "profitMargins": 0.00878,
   "operatingMargins": 0.022739999,
   "returnOnEquity": 0.05845,
   "debtToEquity": 190.005,
   "totalDebt": 584816000,
-  "dividendYield": 9.11
+  "dividendYield": 9.09
 }

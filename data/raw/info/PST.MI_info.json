@@ -1,8 +1,8 @@
 {
   "symbol": "PST.MI",
-  "marketCap": 38508375491.97755,
+  "marketCap": 38444595084.08592,
   "currency": "EUR",
-  "lastPrice": 24.149999618530273,
+  "lastPrice": 24.110000610351562,
   "fiftyTwoWeekLow": 19.280000686645508,
   "fiftyTwoWeekHigh": 29.479999542236328,
   "sharesOutstanding": 1594549735,
@@ -10,14 +10,14 @@
   "longName": "Poste Italiane S.p.A.",
   "sector": "Industrials",
   "industry": "Integrated Freight & Logistics",
-  "trailingPE": 7.8664494,
-  "forwardPE": 12.331999,
-  "priceToBook": 1.7117947,
-  "enterpriseToEbitda": 34.568,
+  "trailingPE": 7.0497074,
+  "forwardPE": 12.492292,
+  "priceToBook": 1.7089596,
+  "enterpriseToEbitda": 34.686,
   "profitMargins": 0.27114,
   "operatingMargins": 0.24215999,
   "returnOnEquity": 0.20391001,
   "debtToEquity": 452.672,
   "totalDebt": 117645000704,
-  "dividendYield": 5.53
+  "dividendYield": 5.42
 }

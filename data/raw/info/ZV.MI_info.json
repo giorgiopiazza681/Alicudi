@@ -1,8 +1,8 @@
 {
   "symbol": "ZV.MI",
-  "marketCap": 583433565.4646873,
+  "marketCap": 566663155.694107,
   "currency": "EUR",
-  "lastPrice": 6.610000133514404,
+  "lastPrice": 6.420000076293945,
   "fiftyTwoWeekLow": 6.03000020980835,
   "fiftyTwoWeekHigh": 8.149999618530273,
   "sharesOutstanding": 88265288,
@@ -10,14 +10,14 @@
   "longName": "Zignago Vetro S.p.A.",
   "sector": "Consumer Cyclical",
   "industry": "Packaging & Containers",
-  "trailingPE": 16.948719,
-  "forwardPE": 14.087209,
-  "priceToBook": 1.6047585,
-  "enterpriseToEbitda": 9.644,
+  "trailingPE": 16.461538,
+  "forwardPE": 13.6822815,
+  "priceToBook": 1.5586308,
+  "enterpriseToEbitda": 9.508,
   "profitMargins": 0.07667,
   "operatingMargins": 0.084309995,
   "returnOnEquity": 0.09573,
   "debtToEquity": 65.55,
   "totalDebt": 240972992,
-  "dividendYield": 3.36
+  "dividendYield": 3.44
 }

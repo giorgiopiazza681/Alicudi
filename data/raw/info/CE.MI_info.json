@@ -1,8 +1,8 @@
 {
   "symbol": "CE.MI",
-  "marketCap": 6747282503.732822,
+  "marketCap": 6788092316.6030655,
   "currency": "EUR",
-  "lastPrice": 19.84000015258789,
+  "lastPrice": 19.959999084472656,
   "fiftyTwoWeekLow": 13.539999961853027,
   "fiftyTwoWeekHigh": 21.739999771118164,
   "sharesOutstanding": 340084801,
@@ -10,12 +10,12 @@
   "longName": "Credito Emiliano S.p.A.",
   "sector": "Financial Services",
   "industry": "Banks - Regional",
-  "trailingPE": 11.402299,
-  "forwardPE": 11.639298,
-  "priceToBook": 1.3970847,
+  "trailingPE": 11.81065,
+  "forwardPE": 11.784988,
+  "priceToBook": 1.4055347,
   "profitMargins": 0.29885,
   "operatingMargins": 0.49216,
   "returnOnEquity": 0.122279994,
   "totalDebt": 8245043200,
-  "dividendYield": 3.94
+  "dividendYield": 3.78
 }

@@ -1,8 +1,8 @@
 {
   "symbol": "MB.MI",
-  "marketCap": 21003068811.13005,
+  "marketCap": 20841692334.929993,
   "currency": "EUR",
-  "lastPrice": 26.030000686645508,
+  "lastPrice": 25.829999923706055,
   "fiftyTwoWeekLow": 14.979999542236328,
   "fiftyTwoWeekHigh": 29.219999313354492,
   "sharesOutstanding": 806879303,
@@ -10,11 +10,11 @@
   "longName": "Mediobanca Banca di Credito Finanziario S.p.A.",
   "sector": "Financial Services",
   "industry": "Banks - Regional",
-  "trailingPE": 16.167702,
-  "forwardPE": 13.8519335,
-  "priceToBook": 1.7752166,
+  "trailingPE": 16.3481,
+  "forwardPE": 13.8541,
+  "priceToBook": 1.7615768,
   "profitMargins": 0.41781,
   "operatingMargins": 0.59855,
   "totalDebt": 57090600960,
-  "dividendYield": 5.05
+  "dividendYield": 4.93
 }

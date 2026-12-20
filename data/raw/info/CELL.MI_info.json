@@ -1,8 +1,8 @@
 {
   "symbol": "CELL.MI",
-  "marketCap": 53021807.05854368,
+  "marketCap": 51965596.76582527,
   "currency": "EUR",
-  "lastPrice": 2.509999990463257,
+  "lastPrice": 2.4600000381469727,
   "fiftyTwoWeekLow": 2.1153221130371094,
   "fiftyTwoWeekHigh": 2.890000104904175,
   "sharesOutstanding": 21124226,
@@ -10,14 +10,14 @@
   "longName": "Cellularline S.p.A.",
   "sector": "Technology",
   "industry": "Consumer Electronics",
-  "forwardPE": 6.5879264,
-  "priceToBook": 0.5466028,
-  "enterpriseToEbitda": 4.625,
+  "forwardPE": 6.4566927,
+  "priceToBook": 0.53571427,
+  "enterpriseToEbitda": 4.559,
   "profitMargins": -0.21865,
   "operatingMargins": 0.0195,
   "returnOnEquity": -0.29703,
   "debtToEquity": 34.41,
   "totalDebt": 33379000,
-  "dividendYield": 4.29,
-  "trailingPE": 6.5879264
+  "dividendYield": 4.43,
+  "trailingPE": 6.4566927
 }

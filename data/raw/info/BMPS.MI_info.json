@@ -1,8 +1,8 @@
 {
   "symbol": "BMPS.MI",
-  "marketCap": 32978991236.457493,
+  "marketCap": 32577920129.026657,
   "currency": "EUR",
-  "lastPrice": 10.854000091552734,
+  "lastPrice": 10.722000122070312,
   "fiftyTwoWeekLow": 6.8480000495910645,
   "fiftyTwoWeekHigh": 12.083999633789062,
   "sharesOutstanding": 3038418183,
@@ -10,12 +10,12 @@
   "longName": "Banca Monte dei Paschi di Siena S.p.A.",
   "sector": "Financial Services",
   "industry": "Banks - Regional",
-  "trailingPE": 10.963636,
-  "forwardPE": 11.927079,
-  "priceToBook": 1.2294971,
+  "trailingPE": 10.830303,
+  "forwardPE": 11.814486,
+  "priceToBook": 1.2145447,
   "profitMargins": 0.71929,
   "operatingMargins": 0.45573002,
   "returnOnEquity": 0.07397,
   "totalDebt": 88936800256,
-  "dividendYield": 8.26
+  "dividendYield": 8.11
 }

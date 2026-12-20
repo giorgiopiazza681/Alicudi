@@ -1,8 +1,8 @@
 {
   "symbol": "WBD.MI",
-  "marketCap": 2212965478.927433,
+  "marketCap": 2266361568.5023737,
   "currency": "EUR",
-  "lastPrice": 2.23799991607666,
+  "lastPrice": 2.2920000553131104,
   "fiftyTwoWeekLow": 1.805999994277954,
   "fiftyTwoWeekHigh": 3.680000066757202,
   "sharesOutstanding": 988813924,
@@ -10,14 +10,14 @@
   "longName": "Webuild S.p.A.",
   "sector": "Industrials",
   "industry": "Engineering & Construction",
-  "trailingPE": 8.952,
-  "forwardPE": 6.275411,
-  "priceToBook": 1.260135,
-  "enterpriseToEbitda": 13.526,
+  "trailingPE": 9.168,
+  "forwardPE": 6.508405,
+  "priceToBook": 1.2905406,
+  "enterpriseToEbitda": 13.96,
   "profitMargins": 0.01949,
   "operatingMargins": -0.0092,
   "returnOnEquity": 0.11915,
   "debtToEquity": 175.257,
   "totalDebt": 3327237120,
-  "dividendYield": 3.71
+  "dividendYield": 3.56
 }

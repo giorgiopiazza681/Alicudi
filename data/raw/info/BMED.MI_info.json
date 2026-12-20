@@ -1,8 +1,8 @@
 {
   "symbol": "BMED.MI",
-  "marketCap": 15858310209.802685,
+  "marketCap": 15414720846.776342,
   "currency": "EUR",
-  "lastPrice": 21.450000762939453,
+  "lastPrice": 20.850000381469727,
   "fiftyTwoWeekLow": 15.989999771118164,
   "fiftyTwoWeekHigh": 24.809999465942383,
   "sharesOutstanding": 739315135,
@@ -10,12 +10,12 @@
   "longName": "Banca Mediolanum S.p.A.",
   "sector": "Financial Services",
   "industry": "Banks - Regional",
-  "trailingPE": 12.398844,
-  "forwardPE": 13.200813,
-  "priceToBook": 3.2618613,
+  "trailingPE": 11.648046,
+  "forwardPE": 12.791411,
+  "priceToBook": 3.1706204,
   "profitMargins": 0.52776,
   "operatingMargins": 0.64179003,
   "returnOnEquity": 0.29125,
   "totalDebt": 1606000000,
-  "dividendYield": 5.32
+  "dividendYield": 5.36
 }

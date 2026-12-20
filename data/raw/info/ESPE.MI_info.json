@@ -1,8 +1,8 @@
 {
   "symbol": "ESPE.MI",
-  "marketCap": 52205334.81566906,
+  "marketCap": 54633487.5,
   "currency": "EUR",
-  "lastPrice": 4.300000190734863,
+  "lastPrice": 4.5,
   "fiftyTwoWeekLow": 2.700000047683716,
   "fiftyTwoWeekHigh": 6.599999904632568,
   "sharesOutstanding": 12140775,
@@ -10,13 +10,13 @@
   "longName": "Espe S.p.A.",
   "sector": "Industrials",
   "industry": "Engineering & Construction",
-  "trailingPE": 6.935484,
-  "priceToBook": 2.6875,
-  "enterpriseToEbitda": 3.904,
+  "trailingPE": 7.377049,
+  "priceToBook": 2.8125,
+  "enterpriseToEbitda": 3.96,
   "profitMargins": 0.080740005,
   "operatingMargins": 0.15956001,
   "returnOnEquity": 0.48264998,
   "debtToEquity": 98.528,
   "totalDebt": 20708982,
-  "dividendYield": 6.79
+  "dividendYield": 6.56
 }

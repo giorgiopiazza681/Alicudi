@@ -1,8 +1,8 @@
 {
   "symbol": "CAI.MI",
-  "marketCap": 267951066.73182106,
+  "marketCap": 258338481.6591053,
   "currency": "EUR",
-  "lastPrice": 2.2300000190734863,
+  "lastPrice": 2.1500000953674316,
   "fiftyTwoWeekLow": 2.009999990463257,
   "fiftyTwoWeekHigh": 2.880000114440918,
   "sharesOutstanding": 120157428,
@@ -10,14 +10,14 @@
   "longName": "Cairo Communication S.p.A.",
   "sector": "Communication Services",
   "industry": "Publishing",
-  "trailingPE": 9.291667,
-  "forwardPE": 8.970594,
-  "priceToBook": 0.4824751,
-  "enterpriseToEbitda": 5.191,
+  "trailingPE": 8.269232,
+  "forwardPE": 8.648779,
+  "priceToBook": 0.4651666,
+  "enterpriseToEbitda": 5.135,
   "profitMargins": 0.02918,
   "operatingMargins": 0.08236,
   "returnOnEquity": 0.05589,
   "debtToEquity": 20.234,
   "totalDebt": 185400000,
-  "dividendYield": 8.13
+  "dividendYield": 8.57
 }

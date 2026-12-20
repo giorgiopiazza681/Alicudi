@@ -1,8 +1,8 @@
 {
   "symbol": "PWS.MI",
-  "marketCap": 174722944.90084648,
+  "marketCap": 190782038.65084648,
   "currency": "EUR",
-  "lastPrice": 13.600000381469727,
+  "lastPrice": 14.850000381469727,
   "fiftyTwoWeekLow": 12.899999618530273,
   "fiftyTwoWeekHigh": 20.0,
   "sharesOutstanding": 12847275,
@@ -10,14 +10,14 @@
   "longName": "Powersoft S.p.A.",
   "sector": "Technology",
   "industry": "Consumer Electronics",
-  "trailingPE": 19.428572,
-  "forwardPE": 12.313264,
-  "priceToBook": 4.6831956,
-  "enterpriseToEbitda": 9.801,
+  "trailingPE": 21.52174,
+  "forwardPE": 13.444998,
+  "priceToBook": 5.1136365,
+  "enterpriseToEbitda": 10.559,
   "profitMargins": 0.10411,
   "operatingMargins": 0.19965,
   "returnOnEquity": 0.27302998,
   "debtToEquity": 145.979,
   "totalDebt": 54470744,
-  "dividendYield": 5.76
+  "dividendYield": 5.18
 }

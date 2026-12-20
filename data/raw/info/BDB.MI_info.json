@@ -1,8 +1,8 @@
 {
   "symbol": "BDB.MI",
-  "marketCap": 2141654504.0121937,
+  "marketCap": 1993145575.147212,
   "currency": "EUR",
-  "lastPrice": 16.440000534057617,
+  "lastPrice": 15.300000190734863,
   "fiftyTwoWeekLow": 7.760000228881836,
   "fiftyTwoWeekHigh": 19.299999237060547,
   "sharesOutstanding": 130270951,
@@ -10,13 +10,13 @@
   "longName": "Banco di Desio e della Brianza S.p.A.",
   "sector": "Financial Services",
   "industry": "Banks - Regional",
-  "trailingPE": 16.77551,
-  "priceToBook": 1.4389497,
+  "trailingPE": 15.454546,
+  "priceToBook": 1.3391684,
   "profitMargins": 0.22296,
   "operatingMargins": 0.35459,
   "returnOnEquity": 0.08802,
   "totalDebt": 3594095104,
-  "dividendYield": 3.26,
-  "enterpriseToEbitda": 9.7297958,
+  "dividendYield": 3.28,
+  "enterpriseToEbitda": 8.96363668,
   "debtToEquity": 65.0
 }

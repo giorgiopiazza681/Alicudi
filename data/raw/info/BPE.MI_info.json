@@ -1,21 +1,21 @@
 {
   "symbol": "BPE.MI",
-  "marketCap": 25292505037.176838,
+  "marketCap": 25214259340.695427,
   "currency": "EUR",
-  "lastPrice": 12.199999809265137,
+  "lastPrice": 12.180000305175781,
   "fiftyTwoWeekLow": 10.085000038146973,
   "fiftyTwoWeekHigh": 15.100000381469727,
-  "sharesOutstanding": 2073156183,
+  "sharesOutstanding": 2070136183,
   "shortName": "BPER BANCA",
   "longName": "BPER Banca SpA",
   "sector": "Financial Services",
   "industry": "Banks - Regional",
-  "trailingPE": 10.892857,
-  "forwardPE": 9.267347,
-  "priceToBook": 1.3431685,
+  "trailingPE": 10.778761,
+  "forwardPE": 9.263766,
+  "priceToBook": 1.3409667,
   "profitMargins": 0.32407,
   "operatingMargins": 0.57265997,
   "returnOnEquity": 0.11351,
   "totalDebt": 28991830016,
-  "dividendYield": 7.44
+  "dividendYield": 7.4
 }

@@ -1,21 +1,21 @@
 {
   "symbol": "EDNR.MI",
-  "marketCap": 8382927532.5,
+  "marketCap": 7937732506.483287,
   "currency": "EUR",
-  "lastPrice": 1.77,
-  "fiftyTwoWeekLow": 1.684000015258789,
-  "fiftyTwoWeekHigh": 2.494999885559082,
+  "lastPrice": 1.6759999990463257,
+  "fiftyTwoWeekLow": 1.649999976158142,
+  "fiftyTwoWeekHigh": 2.4600000381469727,
   "sharesOutstanding": 4736117250,
   "shortName": "EDISON R",
   "longName": "Edison S.p.A.",
   "sector": "Energy",
   "industry": "Oil & Gas Integrated",
-  "trailingPE": 88.5,
-  "priceToBook": 1.3378686,
+  "trailingPE": 83.8,
+  "priceToBook": 1.2668179,
   "profitMargins": 0.0069700005,
   "operatingMargins": 0.00291,
   "returnOnEquity": 0.01846,
   "debtToEquity": 18.249,
   "totalDebt": 1167000064,
-  "dividendYield": 3.65
+  "dividendYield": 3.85
 }

@@ -1,8 +1,8 @@
 {
   "symbol": "JUVE.MI",
-  "marketCap": 612292343.2744217,
+  "marketCap": 710870052.899127,
   "currency": "EUR",
-  "lastPrice": 1.3229999542236328,
+  "lastPrice": 1.5360000133514404,
   "fiftyTwoWeekLow": 1.0720000267028809,
   "fiftyTwoWeekHigh": 2.9800000190734863,
   "sharesOutstanding": 462806020,
@@ -10,14 +10,14 @@
   "longName": "Juventus Football Club S.p.A.",
   "sector": "Communication Services",
   "industry": "Entertainment",
-  "forwardPE": -18.800623,
-  "priceToBook": 47.249996,
-  "enterpriseToEbitda": 10.073,
+  "forwardPE": -11.449017,
+  "priceToBook": 54.857143,
+  "enterpriseToEbitda": 10.952,
   "profitMargins": -0.14401,
   "operatingMargins": -0.08894,
   "returnOnEquity": -5.34,
   "debtToEquity": 31.59981,
   "totalDebt": 362671008,
   "dividendYield": 0.0,
-  "trailingPE": -18.800623
+  "trailingPE": -11.449017
 }

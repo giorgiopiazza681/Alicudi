@@ -1,8 +1,8 @@
 {
   "symbol": "IRC.MI",
-  "marketCap": 56795262.51926422,
+  "marketCap": 57587753.763484955,
   "currency": "EUR",
-  "lastPrice": 2.1500000953674316,
+  "lastPrice": 2.180000066757202,
   "fiftyTwoWeekLow": 1.8049999475479126,
   "fiftyTwoWeekHigh": 2.4600000381469727,
   "sharesOutstanding": 26416400,
@@ -10,14 +10,14 @@
   "longName": "IRCE S.p.A.",
   "sector": "Industrials",
   "industry": "Electrical Equipment & Parts",
-  "trailingPE": 5.375,
-  "forwardPE": 4.9883995,
-  "priceToBook": 0.3367267,
-  "enterpriseToEbitda": 4.534,
+  "trailingPE": 5.1904764,
+  "forwardPE": 5.0697675,
+  "priceToBook": 0.3414252,
+  "enterpriseToEbitda": 4.559,
   "profitMargins": 0.02479,
   "operatingMargins": 0.054569997,
   "returnOnEquity": 0.06565,
   "debtToEquity": 68.392,
   "totalDebt": 115153000,
-  "dividendYield": 2.79
+  "dividendYield": 2.88
 }

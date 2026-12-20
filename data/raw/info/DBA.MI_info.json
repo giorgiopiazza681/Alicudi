@@ -1,8 +1,8 @@
 {
   "symbol": "DBA.MI",
-  "marketCap": 45105383.24985504,
+  "marketCap": 44886955.458164215,
   "currency": "EUR",
-  "lastPrice": 4.130000114440918,
+  "lastPrice": 4.110000133514404,
   "fiftyTwoWeekLow": 3.109999895095825,
   "fiftyTwoWeekHigh": 4.800000190734863,
   "sharesOutstanding": 10921400,
@@ -10,14 +10,14 @@
   "longName": "DBA Group S.p.A.",
   "sector": "Industrials",
   "industry": "Engineering & Construction",
-  "trailingPE": 9.386364,
-  "forwardPE": 7.5351214,
-  "priceToBook": 1.6177047,
-  "enterpriseToEbitda": 3.776,
+  "trailingPE": 9.340909,
+  "forwardPE": 7.498632,
+  "priceToBook": 1.6098708,
+  "enterpriseToEbitda": 3.76,
   "profitMargins": 0.03418,
   "operatingMargins": 0.06341,
   "returnOnEquity": 0.19643,
   "debtToEquity": 52.963,
   "totalDebt": 15555170,
-  "dividendYield": 3.39
+  "dividendYield": 3.41
 }

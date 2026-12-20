@@ -1,8 +1,8 @@
 {
   "symbol": "FM.MI",
-  "marketCap": 521964069.2542238,
+  "marketCap": 507683260.07347775,
   "currency": "EUR",
-  "lastPrice": 7.309999942779541,
+  "lastPrice": 7.110000133514404,
   "fiftyTwoWeekLow": 6.75,
   "fiftyTwoWeekHigh": 9.1899995803833,
   "sharesOutstanding": 71404114,
@@ -10,14 +10,14 @@
   "longName": "Fiera Milano S.p.A.",
   "sector": "Industrials",
   "industry": "Specialty Business Services",
-  "trailingPE": 7.945652,
-  "forwardPE": 10.845696,
-  "priceToBook": 2.898493,
-  "enterpriseToEbitda": 7.507,
+  "trailingPE": 7.728261,
+  "forwardPE": 10.548962,
+  "priceToBook": 2.819191,
+  "enterpriseToEbitda": 7.449,
   "profitMargins": 0.14816,
   "operatingMargins": 0.20788999,
   "returnOnEquity": 0.39477003,
   "debtToEquity": 177.373,
   "totalDebt": 331271008,
-  "dividendYield": 3.64
+  "dividendYield": 3.5
 }

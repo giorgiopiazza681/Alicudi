@@ -1,8 +1,8 @@
 {
   "symbol": "ETH.MI",
-  "marketCap": 73989155.83500695,
+  "marketCap": 69761203.39799166,
   "currency": "EUR",
-  "lastPrice": 1.1200000047683716,
+  "lastPrice": 1.055999994277954,
   "fiftyTwoWeekLow": 0.8289999961853027,
   "fiftyTwoWeekHigh": 1.5579999685287476,
   "sharesOutstanding": 66061746,
@@ -10,14 +10,14 @@
   "longName": "Eurotech S.p.A.",
   "sector": "Technology",
   "industry": "Computer Hardware",
-  "forwardPE": -560.0,
-  "priceToBook": 1.1440246,
-  "enterpriseToEbitda": -16.402,
+  "forwardPE": -528.0,
+  "priceToBook": 1.0786517,
+  "enterpriseToEbitda": -15.838,
   "profitMargins": -0.12481,
   "operatingMargins": -0.042140003,
   "returnOnEquity": -0.12636,
   "debtToEquity": 30.412,
   "totalDebt": 17722000,
   "dividendYield": 0.0,
-  "trailingPE": -560.0
+  "trailingPE": -528.0
 }
