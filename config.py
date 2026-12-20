@@ -41,3 +41,6 @@ PAPER_ACCOUNT_CAPITAL_EUR = 100_000.0     # €100,000 demo account allocation
 PAPER_CASH_BUFFER_PCT = 0.015             # 1.5% cash buffer for fees & share rounding
 MIN_REBALANCE_TRADE_EUR = 250.0           # Skip micro-adjustments below €250
 LIMIT_ORDER_SLIPPAGE_BPS = 35             # 35 bps limit collar for small-cap liquidity protection
+
+# Google Sheets Paper Portfolio Tracker
+GSHEET_PAPER_ID = "1ICJ2PG1HR4A4bVi7qA1AHQxnpukZUYFbpsh3wJuNb8g"
