@@ -21,19 +21,6 @@ An institutional-grade quantitative framework for stock selection, portfolio con
 
 ---
 
-## 🏛️ Survivorship-Bias-Free Historical Database (1999 – 2026)
-
-- **714 Official Borsa Italiana Delistings & Revocations (1995–2024)**: Extracted from `revoche_dal_1995.pdf` (`data/processed/delistings_registry.parquet`) with exact dates and regulatory causes (*Bankruptcy / Judicial Liquidation*, *Mandatory Tender Offers / OPA*, *Mergers*).
-- **1,236 Historical Admissions & IPOs (1995–2024)**: Extracted from `ammissioni_dal_1995.pdf` (`data/processed/admissions_registry.parquet`).
-- **6,077 Official Borsa Italiana Annual Panel Observations (2007–2023)**: Extracted from 17 official annual market yearbooks `scambi_2007.pdf` – `scambi_2023.pdf` (`data/processed/borsa_italiana_annual_panel_2007_2023.parquet`).
-- **248 Dynamically Eligible Point-in-Time Small & Mid Caps ($\text{MarketCap}_{i,t} \le \text{€}1.0\text{B}$)**:
-  - **147 Active Companies** (including 15 *Graduated Multibaggers* such as *Reply*, *Interpump*, *Recordati*, *De'Longhi*, *Cembre*, *El.En.*, *SOL*, *ERG*, *Banca Generali*, *Azimut* during the years when their market cap was $\le \text{€}1.0\text{B}$).
-  - **68 Acquired / Tender Offer Delistings (M&A / OPA)** (*La Doria*, *Salcef*, *SAES Getters*, *Prima Industrie*, *Reno De Medici*, *Retelit*, *Tod's*, *Gewiss*, etc.).
-  - **28 Bankrupt / Judicially Insolvent / Revoked Companies** (*Astaldi*, *Bio-on*, *Biancamano*, *Mariella Burani*, *Finmatica*, *Eutelia*, *Snia*, *Socotherm*, *Ki Group*, *Bioera*, etc.).
-  - **5 Restructured / Merged / Voluntarily Delisted Companies**.
-
----
-
 ## 📊 Comparative Performance vs FTSE MIB TR (2000 – 2026)
 
 Out-of-sample walk-forward backtest from **January 2000 to November 2026 (6,884 trading days, 27.3 years)**:
